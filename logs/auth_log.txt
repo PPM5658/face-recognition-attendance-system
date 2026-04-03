@@ -1,0 +1,2059 @@
+[2026-04-01 19:58:07,111] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED
+[2026-04-01 19:58:07,112] [WARNING] [core.state_machine] Invalid transition: State.FACE_VERIFIED -> State.UNLOCKED
+[2026-04-01 20:25:21,024] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED
+[2026-04-01 20:25:21,024] [WARNING] [core.state_machine] Invalid transition: State.FACE_VERIFIED -> State.UNLOCKED
+[2026-04-01 20:29:33,045] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED
+[2026-04-01 20:29:33,045] [WARNING] [core.state_machine] Invalid transition: State.FACE_VERIFIED -> State.UNLOCKED
+[2026-04-01 20:32:21,134] [INFO] [main] Starting enrollment for: Pavan
+[2026-04-01 20:33:39,743] [INFO] [main] Starting enrollment for: Pavan
+[2026-04-01 20:33:45,772] [INFO] [services.enrollment] Enrolled Pavan successfully
+[2026-04-01 20:33:49,195] [INFO] [main] Starting enrollment for: Pavan
+[2026-04-01 20:33:56,337] [INFO] [services.enrollment] Enrolled Pavan successfully
+[2026-04-01 20:35:34,816] [INFO] [main] Starting authentication pipeline
+[2026-04-01 20:35:34,821] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-01 20:35:34,854] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-01 20:35:35,809] [INFO] [core.pipeline] Camera initialized
+[2026-04-01 20:35:35,809] [INFO] [core.pipeline] Auth pipeline running. Press ESC to quit.
+[2026-04-01 20:35:35,971] [DEBUG] [core.pipeline] Low FPS: 6.1
+[2026-04-01 20:42:13,132] [INFO] [main] Starting authentication pipeline
+[2026-04-01 20:42:13,132] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-01 20:42:13,190] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-01 20:42:22,343] [INFO] [core.pipeline] Camera initialized
+[2026-04-01 20:42:22,343] [INFO] [core.pipeline] Auth pipeline running. Press ESC to quit.
+[2026-04-01 20:42:22,664] [DEBUG] [core.pipeline] Low FPS: 3.1
+[2026-04-01 20:42:22,774] [DEBUG] [core.pipeline] Low FPS: 9.1
+[2026-04-01 20:42:23,460] [INFO] [services.face_service] Face verified: Pavan (distance=0.323)
+[2026-04-01 20:42:23,460] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-01 20:42:23,470] [DEBUG] [core.pipeline] Low FPS: 2.1
+[2026-04-01 20:42:23,538] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 20:42:25,763] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-01 20:42:27,984] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 20:42:27,984] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:42:29,853] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-01 20:42:30,254] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-01 20:42:33,970] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:33,972] [INFO] [services.eye_service] Sequence: ['BLINK', 'RIGHT']
+[2026-04-01 20:42:34,104] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:34,104] [INFO] [services.eye_service] Sequence: ['BLINK', 'RIGHT', 'RIGHT']
+[2026-04-01 20:42:34,104] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:42:34,104] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:42:34,104] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:42:34,242] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:35,443] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:35,587] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:35,715] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:35,843] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:35,988] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:36,114] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:37,250] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:37,374] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:37,524] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:38,258] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-01 20:42:38,764] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 20:42:38,764] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:42:41,475] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:41,475] [INFO] [services.eye_service] Sequence: ['BLINK', 'RIGHT']
+[2026-04-01 20:42:41,600] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:41,600] [INFO] [services.eye_service] Sequence: ['BLINK', 'RIGHT', 'RIGHT']
+[2026-04-01 20:42:41,600] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:42:41,600] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:42:41,600] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:42:41,842] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:42:42,948] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 20:42:42,948] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:42:49,315] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 20:42:49,315] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:42:49,853] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-01 20:42:51,954] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 20:42:51,954] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 20:42:51,954] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:42:51,954] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:42:51,954] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:42:52,570] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 20:42:52,570] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:42:53,824] [DEBUG] [services.eye_service] BLINK detected (EAR=0.229)
+[2026-04-01 20:42:53,824] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:42:56,653] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-01 20:42:57,395] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 20:42:57,395] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 20:42:57,395] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:42:57,395] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:42:57,395] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:42:59,140] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 20:42:59,140] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:43:03,452] [DEBUG] [core.pipeline] Low FPS: 12.8
+[2026-04-01 20:43:03,967] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-01 20:43:03,967] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:43:07,359] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:43:07,359] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'RIGHT']
+[2026-04-01 20:43:07,359] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:43:07,363] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:43:07,363] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:43:08,180] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-01 20:43:08,308] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-01 20:43:11,395] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 20:43:11,395] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:43:13,446] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-01 20:43:13,701] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 20:43:13,701] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:43:14,066] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 20:43:14,066] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 20:43:14,066] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:43:14,066] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:43:14,066] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:43:18,498] [DEBUG] [services.eye_service] BLINK detected (EAR=0.218)
+[2026-04-01 20:43:18,498] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:43:19,852] [DEBUG] [core.pipeline] Low FPS: 3.9
+[2026-04-01 20:43:20,892] [DEBUG] [core.pipeline] Low FPS: 4.5
+[2026-04-01 20:43:21,671] [DEBUG] [core.pipeline] Low FPS: 4.3
+[2026-04-01 20:43:22,475] [DEBUG] [core.pipeline] Low FPS: 4.2
+[2026-04-01 20:43:23,053] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-01 20:43:23,315] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 20:43:23,315] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:43:23,454] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-01 20:43:24,660] [DEBUG] [core.pipeline] Low FPS: 6.0
+[2026-04-01 20:43:27,777] [DEBUG] [core.pipeline] Low FPS: 4.7
+[2026-04-01 20:43:29,581] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 20:43:29,581] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:43:29,581] [WARNING] [core.pipeline] Gesture timeout. Reset.
+[2026-04-01 20:43:29,853] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-01 20:43:30,989] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 20:43:30,989] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:43:33,236] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 20:43:33,236] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:43:33,982] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-01 20:43:34,069] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-01 20:43:34,069] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 20:43:34,069] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:43:34,069] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:43:34,069] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:43:34,714] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-01 20:43:34,714] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:43:34,866] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 20:43:34,866] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:43:36,473] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-01 20:43:36,655] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-01 20:43:37,060] [DEBUG] [core.pipeline] Low FPS: 14.2
+[2026-04-01 20:43:38,258] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 20:43:38,381] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 20:43:38,381] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 20:43:38,381] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:43:38,381] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:43:38,381] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:43:38,499] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 20:43:38,499] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:43:39,062] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-01 20:43:40,067] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 20:43:40,067] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:43:41,629] [INFO] [main] Interrupted by user
+[2026-04-01 20:59:21,340] [INFO] [main] Starting authentication pipeline
+[2026-04-01 20:59:21,345] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-01 20:59:21,374] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-01 20:59:30,326] [INFO] [core.pipeline] Camera initialized
+[2026-04-01 20:59:30,326] [INFO] [core.pipeline] Auth pipeline running. Press ESC to quit.
+[2026-04-01 20:59:30,534] [DEBUG] [core.pipeline] Low FPS: 4.8
+[2026-04-01 20:59:31,274] [INFO] [services.face_service] Face verified: Pavan (distance=0.265)
+[2026-04-01 20:59:31,274] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-01 20:59:31,290] [DEBUG] [core.pipeline] Low FPS: 2.1
+[2026-04-01 20:59:31,726] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-01 20:59:35,250] [DEBUG] [services.eye_service] BLINK detected (EAR=0.226)
+[2026-04-01 20:59:35,250] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:59:36,428] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-01 20:59:36,428] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT']
+[2026-04-01 20:59:36,542] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-01 20:59:36,542] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT', 'LEFT']
+[2026-04-01 20:59:36,542] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:59:36,542] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:59:36,542] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:59:38,353] [DEBUG] [services.eye_service] BLINK detected (EAR=0.218)
+[2026-04-01 20:59:38,360] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:59:42,152] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 20:59:42,152] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:59:42,466] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-01 20:59:42,466] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 20:59:42,466] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:59:42,466] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:59:42,466] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:59:43,732] [DEBUG] [services.eye_service] BLINK detected (EAR=0.217)
+[2026-04-01 20:59:43,732] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:59:45,462] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-01 20:59:45,980] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 20:59:45,980] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 20:59:46,201] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 20:59:46,201] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 20:59:46,201] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:59:46,201] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:59:46,201] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:59:48,583] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 20:59:48,583] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:59:49,648] [DEBUG] [core.pipeline] Low FPS: 10.4
+[2026-04-01 20:59:50,707] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:59:50,707] [INFO] [services.eye_service] Sequence: ['BLINK', 'RIGHT']
+[2026-04-01 20:59:50,813] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:59:50,824] [INFO] [services.eye_service] Sequence: ['BLINK', 'RIGHT', 'RIGHT']
+[2026-04-01 20:59:50,825] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 20:59:50,825] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 20:59:50,825] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 20:59:50,962] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:59:54,406] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-01 20:59:54,623] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:59:54,750] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:59:54,866] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 20:59:57,091] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 20:59:57,091] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 20:59:58,127] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-01 21:00:00,370] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 21:00:00,370] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:00:01,043] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 21:00:01,043] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:00:01,043] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:00:01,043] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:00:01,043] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:00:02,554] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 21:00:02,554] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:00:03,026] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-01 21:00:03,649] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:00:03,649] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:00:03,748] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:00:03,748] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:00:03,748] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:00:03,748] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:00:03,748] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:00:04,131] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:00:04,132] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:00:04,926] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-01 21:00:08,557] [DEBUG] [services.eye_service] BLINK detected (EAR=0.234)
+[2026-04-01 21:00:08,557] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:00:10,115] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 21:00:10,115] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:00:10,115] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:00:10,115] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:00:10,115] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:00:10,258] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:00:10,258] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:00:11,325] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-01 21:00:11,525] [DEBUG] [services.eye_service] BLINK detected (EAR=0.223)
+[2026-04-01 21:00:11,525] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:00:12,271] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-01 21:00:12,271] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:00:12,273] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:00:12,273] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:00:12,274] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:00:14,836] [DEBUG] [services.eye_service] BLINK detected (EAR=0.223)
+[2026-04-01 21:00:14,836] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:00:17,190] [DEBUG] [services.eye_service] BLINK detected (EAR=0.227)
+[2026-04-01 21:00:17,190] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:00:20,313] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 21:00:20,322] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:00:20,323] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:00:20,323] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:00:20,323] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:00:24,525] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-01 21:00:24,926] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-01 21:00:26,709] [DEBUG] [services.eye_service] BLINK detected (EAR=0.218)
+[2026-04-01 21:00:26,709] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:00:29,685] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-01 21:00:30,079] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 21:00:30,079] [INFO] [services.eye_service] Sequence: ['BLINK', 'RIGHT']
+[2026-04-01 21:00:30,461] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 21:00:30,463] [INFO] [services.eye_service] Sequence: ['BLINK', 'RIGHT', 'RIGHT']
+[2026-04-01 21:00:30,463] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:00:30,463] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:00:30,463] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:00:33,606] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:00:33,606] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:00:33,972] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-01 21:00:34,908] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-01 21:00:35,213] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-01 21:00:35,213] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:00:36,274] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-01 21:00:38,126] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-01 21:00:42,514] [DEBUG] [services.eye_service] BLINK detected (EAR=0.218)
+[2026-04-01 21:00:42,514] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:00:42,514] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:00:42,514] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:00:42,514] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:00:44,924] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-01 21:00:46,537] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-01 21:00:46,702] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-01 21:00:46,939] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-01 21:00:47,340] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-01 21:00:51,740] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-01 21:00:54,254] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-01 21:00:58,126] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-01 21:00:58,287] [DEBUG] [services.eye_service] BLINK detected (EAR=0.225)
+[2026-04-01 21:00:58,287] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:01:00,710] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:01:00,710] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:01:01,679] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 21:01:01,679] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:01:01,679] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:01:01,679] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:01:01,679] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:01:02,822] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:01:02,822] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:01:03,795] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 21:01:03,795] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:01:04,525] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 21:01:04,565] [DEBUG] [services.eye_service] BLINK detected (EAR=0.218)
+[2026-04-01 21:01:04,565] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:01:04,565] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:01:04,565] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:01:04,565] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:01:06,937] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-01 21:01:08,410] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:01:08,410] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:01:11,340] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 21:01:11,736] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-01 21:01:12,539] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-01 21:01:12,938] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 21:01:13,338] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-01 21:01:16,669] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-01 21:01:18,137] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-01 21:01:19,338] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 21:01:20,139] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 21:01:21,541] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 21:01:21,541] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:01:21,541] [WARNING] [core.pipeline] Gesture timeout. Reset.
+[2026-04-01 21:01:25,639] [DEBUG] [services.eye_service] BLINK detected (EAR=0.221)
+[2026-04-01 21:01:25,639] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:01:26,311] [DEBUG] [services.eye_service] BLINK detected (EAR=0.218)
+[2026-04-01 21:01:26,311] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:01:26,470] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 21:01:26,471] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'RIGHT']
+[2026-04-01 21:01:26,471] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:01:26,472] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:01:26,472] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:01:27,844] [DEBUG] [services.eye_service] BLINK detected (EAR=0.217)
+[2026-04-01 21:01:27,844] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:01:31,094] [DEBUG] [services.eye_service] BLINK detected (EAR=0.226)
+[2026-04-01 21:01:31,094] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:01:31,325] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-01 21:01:32,736] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 21:01:32,736] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'RIGHT']
+[2026-04-01 21:01:32,736] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:01:32,736] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:01:32,736] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:01:33,138] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 21:01:34,885] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:01:34,887] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:01:37,726] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 21:01:39,769] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-01 21:01:39,769] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:01:40,774] [DEBUG] [services.eye_service] BLINK detected (EAR=0.219)
+[2026-04-01 21:01:40,774] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:01:40,774] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:01:40,774] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:01:40,774] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:01:42,178] [DEBUG] [services.eye_service] BLINK detected (EAR=0.219)
+[2026-04-01 21:01:42,178] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:01:44,526] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-01 21:01:50,927] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-01 21:01:51,325] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-01 21:01:51,741] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:01:51,741] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:01:51,927] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 21:01:51,927] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:01:51,927] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:01:51,927] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:01:51,927] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:01:53,734] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-01 21:01:55,027] [DEBUG] [services.eye_service] BLINK detected (EAR=0.219)
+[2026-04-01 21:01:55,027] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:01:56,484] [DEBUG] [core.pipeline] Low FPS: 4.1
+[2026-04-01 21:01:57,417] [DEBUG] [core.pipeline] Low FPS: 4.2
+[2026-04-01 21:01:57,734] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-01 21:01:58,136] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-01 21:01:58,537] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-01 21:01:58,937] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-01 21:01:59,334] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-01 21:02:04,156] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 21:02:04,156] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:02:04,158] [INFO] [main] Interrupted by user
+[2026-04-01 21:02:11,359] [INFO] [main] Starting authentication pipeline
+[2026-04-01 21:02:11,361] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-01 21:02:11,378] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-01 21:02:20,050] [INFO] [core.pipeline] Camera initialized
+[2026-04-01 21:02:20,050] [INFO] [core.pipeline] Auth pipeline running. Press ESC to quit.
+[2026-04-01 21:02:20,235] [DEBUG] [core.pipeline] Low FPS: 5.4
+[2026-04-01 21:02:20,699] [DEBUG] [core.pipeline] Low FPS: 5.9
+[2026-04-01 21:02:21,156] [DEBUG] [core.pipeline] Low FPS: 5.2
+[2026-04-01 21:02:21,547] [DEBUG] [core.pipeline] Low FPS: 5.4
+[2026-04-01 21:02:21,974] [DEBUG] [core.pipeline] Low FPS: 6.0
+[2026-04-01 21:02:22,429] [DEBUG] [core.pipeline] Low FPS: 6.4
+[2026-04-01 21:02:22,864] [DEBUG] [core.pipeline] Low FPS: 6.3
+[2026-04-01 21:02:23,307] [DEBUG] [core.pipeline] Low FPS: 5.9
+[2026-04-01 21:02:23,727] [DEBUG] [core.pipeline] Low FPS: 5.8
+[2026-04-01 21:02:24,145] [DEBUG] [core.pipeline] Low FPS: 6.3
+[2026-04-01 21:02:24,600] [DEBUG] [core.pipeline] Low FPS: 5.5
+[2026-04-01 21:02:25,011] [DEBUG] [core.pipeline] Low FPS: 6.1
+[2026-04-01 21:02:25,447] [DEBUG] [core.pipeline] Low FPS: 6.1
+[2026-04-01 21:02:25,914] [DEBUG] [core.pipeline] Low FPS: 5.4
+[2026-04-01 21:02:26,316] [DEBUG] [core.pipeline] Low FPS: 6.4
+[2026-04-01 21:02:26,753] [DEBUG] [core.pipeline] Low FPS: 6.3
+[2026-04-01 21:02:27,480] [INFO] [services.face_service] Face verified: Pavan (distance=0.252)
+[2026-04-01 21:02:27,480] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-01 21:02:27,490] [DEBUG] [core.pipeline] Low FPS: 2.2
+[2026-04-01 21:02:27,873] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-01 21:02:30,272] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:02:30,272] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:02:30,834] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-01 21:02:32,538] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 21:02:32,542] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:02:34,287] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-01 21:02:34,685] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-01 21:02:35,084] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-01 21:02:35,485] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-01 21:02:35,883] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-01 21:02:36,283] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-01 21:02:41,483] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 21:02:41,882] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-01 21:02:42,282] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-01 21:02:43,083] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-01 21:02:45,715] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 21:02:45,716] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:02:45,716] [WARNING] [core.pipeline] Gesture timeout. Reset.
+[2026-04-01 21:02:46,041] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:02:46,041] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:02:47,414] [DEBUG] [services.eye_service] BLINK detected (EAR=0.227)
+[2026-04-01 21:02:47,414] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:02:47,873] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-01 21:02:48,951] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 21:02:48,951] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:02:48,951] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:02:48,951] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:02:48,951] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:02:54,271] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-01 21:03:01,073] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-01 21:03:08,781] [DEBUG] [services.eye_service] BLINK detected (EAR=0.217)
+[2026-04-01 21:03:08,781] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:03:13,706] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-01 21:03:16,316] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-01 21:03:16,316] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT']
+[2026-04-01 21:03:18,489] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-01 21:03:18,935] [DEBUG] [services.eye_service] BLINK detected (EAR=0.219)
+[2026-04-01 21:03:18,935] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:03:18,935] [WARNING] [core.pipeline] Gesture timeout. Reset.
+[2026-04-01 21:03:19,798] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-01 21:03:19,798] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:03:19,929] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:03:19,930] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:03:20,674] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-01 21:03:20,875] [DEBUG] [core.pipeline] Low FPS: 9.5
+[2026-04-01 21:03:21,072] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-01 21:03:22,375] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-01 21:03:22,375] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:03:22,375] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:03:22,375] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:03:22,375] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:03:23,561] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:03:23,561] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:03:24,295] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 21:03:24,295] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:03:24,664] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-01 21:03:24,664] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:03:24,664] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:03:24,664] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:03:24,665] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:03:26,473] [DEBUG] [services.eye_service] BLINK detected (EAR=0.222)
+[2026-04-01 21:03:26,473] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:03:28,487] [DEBUG] [services.eye_service] BLINK detected (EAR=0.223)
+[2026-04-01 21:03:28,487] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:03:29,188] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-01 21:03:29,188] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:03:29,188] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:03:29,188] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:03:29,188] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:03:30,183] [DEBUG] [services.eye_service] BLINK detected (EAR=0.224)
+[2026-04-01 21:03:30,183] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:03:31,190] [DEBUG] [services.eye_service] BLINK detected (EAR=0.225)
+[2026-04-01 21:03:31,191] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:03:31,833] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:03:31,833] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:03:31,833] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:03:31,833] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:03:31,833] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:03:34,274] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-01 21:03:34,344] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:03:34,344] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:03:36,587] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:03:36,587] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:03:36,953] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 21:03:36,954] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:03:36,954] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:03:36,954] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:03:36,954] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:03:37,048] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-01 21:03:37,049] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:03:38,021] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:03:38,021] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:03:38,455] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:03:38,455] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:03:38,455] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:03:38,455] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:03:38,455] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:03:38,598] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:03:38,598] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:03:38,965] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-01 21:03:38,965] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:03:39,379] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-01 21:03:39,656] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-01 21:03:39,658] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:03:39,658] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:03:39,658] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:03:39,658] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:03:40,449] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-01 21:03:40,449] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:03:40,978] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-01 21:03:40,978] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:03:41,540] [INFO] [main] Interrupted by user
+[2026-04-01 21:04:46,173] [INFO] [main] Starting authentication pipeline
+[2026-04-01 21:04:46,173] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-01 21:04:46,191] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-01 21:04:54,836] [INFO] [core.pipeline] Camera initialized
+[2026-04-01 21:04:54,836] [INFO] [core.pipeline] Auth pipeline running. Press ESC to quit.
+[2026-04-01 21:04:55,020] [DEBUG] [core.pipeline] Low FPS: 5.5
+[2026-04-01 21:04:55,473] [DEBUG] [core.pipeline] Low FPS: 6.2
+[2026-04-01 21:04:55,928] [DEBUG] [core.pipeline] Low FPS: 5.4
+[2026-04-01 21:04:56,310] [DEBUG] [core.pipeline] Low FPS: 6.1
+[2026-04-01 21:04:56,647] [DEBUG] [core.pipeline] Low FPS: 6.3
+[2026-04-01 21:04:57,019] [DEBUG] [core.pipeline] Low FPS: 5.9
+[2026-04-01 21:04:57,432] [DEBUG] [core.pipeline] Low FPS: 6.0
+[2026-04-01 21:04:57,856] [DEBUG] [core.pipeline] Low FPS: 6.3
+[2026-04-01 21:04:58,475] [INFO] [services.face_service] Face verified: Pavan (distance=0.214)
+[2026-04-01 21:04:58,475] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-01 21:04:58,483] [DEBUG] [core.pipeline] Low FPS: 2.2
+[2026-04-01 21:05:00,215] [DEBUG] [services.eye_service] BLINK detected (EAR=0.226)
+[2026-04-01 21:05:00,215] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:05:02,258] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-01 21:05:04,565] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-01 21:05:04,565] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT']
+[2026-04-01 21:05:06,099] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 21:05:06,099] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT', 'RIGHT']
+[2026-04-01 21:05:06,099] [INFO] [services.eye_service] Gesture score: 0.67
+[2026-04-01 21:05:06,099] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:05:06,099] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:05:07,077] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 21:05:07,207] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-01 21:05:09,057] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-01 21:05:10,394] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:05:10,394] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:05:12,289] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:05:12,289] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:05:13,014] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-01 21:05:13,014] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:05:13,014] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:05:13,014] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:05:13,014] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:05:16,057] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-01 21:05:16,058] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:05:19,548] [DEBUG] [services.eye_service] BLINK detected (EAR=0.224)
+[2026-04-01 21:05:19,548] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:05:21,318] [DEBUG] [services.eye_service] BLINK detected (EAR=0.223)
+[2026-04-01 21:05:21,318] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-01 21:05:21,318] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-01 21:05:21,318] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-01 21:05:21,318] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-01 21:05:22,255] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-01 21:05:22,655] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-01 21:05:26,222] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-01 21:05:26,223] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-01 21:05:26,951] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-01 21:05:26,951] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-01 21:05:27,944] [DEBUG] [core.pipeline] Low FPS: 14.2
+[2026-04-01 21:05:30,671] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-01 21:05:35,205] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-01 21:05:35,867] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-01 21:05:36,489] [INFO] [main] Interrupted by user
+[2026-04-02 00:18:41,063] [INFO] [main] Starting authentication pipeline
+[2026-04-02 00:18:41,063] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 00:18:41,092] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 00:18:58,923] [INFO] [core.pipeline] Camera initialized
+[2026-04-02 00:18:58,923] [INFO] [core.pipeline] Auth pipeline running. Press ESC to quit.
+[2026-04-02 00:18:59,232] [DEBUG] [core.pipeline] Low FPS: 3.2
+[2026-04-02 00:18:59,334] [DEBUG] [core.pipeline] Low FPS: 9.8
+[2026-04-02 00:19:00,416] [INFO] [services.face_service] Face verified: Pavan (distance=0.371)
+[2026-04-02 00:19:00,418] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-02 00:19:00,425] [DEBUG] [core.pipeline] Low FPS: 1.2
+[2026-04-02 00:19:00,502] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:19:02,213] [DEBUG] [services.eye_service] BLINK detected (EAR=0.223)
+[2026-04-02 00:19:02,215] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:19:03,165] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-02 00:19:03,165] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:19:03,536] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:19:04,344] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-02 00:19:04,352] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'RIGHT']
+[2026-04-02 00:19:04,352] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:19:04,352] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:19:04,352] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:19:04,992] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-02 00:19:04,992] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:19:05,631] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:19:06,466] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-02 00:19:06,466] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:19:07,119] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-02 00:19:07,120] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:19:07,120] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:19:07,120] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:19:07,120] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:19:07,929] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:19:10,919] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:19:12,041] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-02 00:19:12,041] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:19:13,033] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:19:15,580] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:19:18,043] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:19:18,130] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-02 00:19:18,130] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:19:19,254] [DEBUG] [services.eye_service] BLINK detected (EAR=0.220)
+[2026-04-02 00:19:19,254] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:19:19,254] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:19:19,254] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:19:19,254] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:19:20,175] [DEBUG] [core.pipeline] Low FPS: 10.7
+[2026-04-02 00:19:22,247] [DEBUG] [core.pipeline] Low FPS: 11.6
+[2026-04-02 00:19:22,578] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-02 00:19:22,580] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:19:24,135] [DEBUG] [services.eye_service] BLINK detected (EAR=0.225)
+[2026-04-02 00:19:24,135] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:19:24,331] [DEBUG] [core.pipeline] Low FPS: 9.4
+[2026-04-02 00:19:24,441] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:19:24,657] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:19:24,657] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'LEFT']
+[2026-04-02 00:19:24,657] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:19:24,657] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:19:24,657] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:19:26,664] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:19:26,733] [DEBUG] [services.eye_service] BLINK detected (EAR=0.217)
+[2026-04-02 00:19:26,733] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:19:29,193] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:19:31,363] [DEBUG] [core.pipeline] Low FPS: 10.1
+[2026-04-02 00:19:33,904] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:19:34,067] [DEBUG] [services.eye_service] BLINK detected (EAR=0.225)
+[2026-04-02 00:19:34,067] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:19:34,500] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-02 00:19:35,409] [DEBUG] [services.eye_service] BLINK detected (EAR=0.237)
+[2026-04-02 00:19:35,409] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:19:35,409] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:19:35,409] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:19:35,409] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:19:36,114] [DEBUG] [core.pipeline] Low FPS: 10.3
+[2026-04-02 00:19:36,336] [DEBUG] [services.eye_service] BLINK detected (EAR=0.222)
+[2026-04-02 00:19:36,336] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:19:38,676] [DEBUG] [core.pipeline] Low FPS: 10.1
+[2026-04-02 00:19:39,185] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:19:39,185] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT']
+[2026-04-02 00:19:40,501] [DEBUG] [services.eye_service] BLINK detected (EAR=0.223)
+[2026-04-02 00:19:40,501] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT', 'BLINK']
+[2026-04-02 00:19:40,501] [INFO] [services.eye_service] Gesture score: 0.67
+[2026-04-02 00:19:40,501] [INFO] [core.state_machine] State: FACE_VERIFIED -> EYE_AUTH (Pavan)
+[2026-04-02 00:19:40,501] [INFO] [core.state_machine] State: EYE_AUTH -> UNLOCKED (Pavan)
+[2026-04-02 00:19:40,501] [INFO] [core.pipeline] 🔓 System UNLOCKED!
+[2026-04-02 00:19:42,420] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:19:45,505] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:19:45,505] [INFO] [core.state_machine] System reset to LOCKED
+[2026-04-02 00:19:46,269] [INFO] [services.face_service] Face verified: Pavan (distance=0.358)
+[2026-04-02 00:19:46,269] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-02 00:19:46,277] [DEBUG] [core.pipeline] Low FPS: 1.8
+[2026-04-02 00:19:46,572] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:19:48,528] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-02 00:19:48,528] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:19:48,661] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:19:50,976] [DEBUG] [core.pipeline] Low FPS: 9.3
+[2026-04-02 00:19:53,393] [DEBUG] [services.eye_service] BLINK detected (EAR=0.227)
+[2026-04-02 00:19:53,393] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:19:53,541] [DEBUG] [core.pipeline] Low FPS: 10.1
+[2026-04-02 00:19:55,626] [DEBUG] [core.pipeline] Low FPS: 9.5
+[2026-04-02 00:19:55,673] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-02 00:19:55,673] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:19:55,673] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:19:55,673] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:19:55,673] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:19:57,073] [DEBUG] [services.eye_service] BLINK detected (EAR=0.217)
+[2026-04-02 00:19:57,073] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:19:59,797] [DEBUG] [services.eye_service] BLINK detected (EAR=0.222)
+[2026-04-02 00:19:59,797] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:00,016] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:20:00,256] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:20:01,299] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-02 00:20:01,299] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'RIGHT']
+[2026-04-02 00:20:01,299] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:20:01,299] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:20:01,301] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:20:01,552] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-02 00:20:02,582] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:20:03,222] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-02 00:20:03,222] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:20:04,017] [DEBUG] [services.eye_service] BLINK detected (EAR=0.239)
+[2026-04-02 00:20:04,017] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:04,516] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:20:04,725] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:20:05,122] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-02 00:20:05,122] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:20:05,122] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:20:05,122] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:20:05,122] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:20:05,333] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-02 00:20:05,333] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:20:06,824] [DEBUG] [core.pipeline] Low FPS: 10.7
+[2026-04-02 00:20:07,010] [DEBUG] [services.eye_service] BLINK detected (EAR=0.223)
+[2026-04-02 00:20:07,012] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:08,165] [DEBUG] [services.eye_service] BLINK detected (EAR=0.237)
+[2026-04-02 00:20:08,167] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:20:08,167] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:20:08,167] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:20:08,167] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:20:08,970] [DEBUG] [core.pipeline] Low FPS: 9.7
+[2026-04-02 00:20:09,408] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-02 00:20:09,408] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:20:10,516] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-02 00:20:10,519] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:11,057] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-02 00:20:11,057] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:20:11,057] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:20:11,057] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:20:11,057] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:20:11,264] [DEBUG] [core.pipeline] Low FPS: 10.5
+[2026-04-02 00:20:11,652] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-02 00:20:11,652] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:20:12,657] [DEBUG] [services.eye_service] BLINK detected (EAR=0.249)
+[2026-04-02 00:20:12,657] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:13,789] [DEBUG] [core.pipeline] Low FPS: 9.4
+[2026-04-02 00:20:15,105] [DEBUG] [services.eye_service] BLINK detected (EAR=0.219)
+[2026-04-02 00:20:15,105] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:20:15,105] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:20:15,105] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:20:15,105] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:20:16,250] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:20:16,945] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-02 00:20:16,945] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:20:17,656] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-02 00:20:17,656] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:18,020] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-02 00:20:18,496] [DEBUG] [core.pipeline] Low FPS: 10.7
+[2026-04-02 00:20:18,632] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-02 00:20:18,632] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:20:18,632] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:20:18,632] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:20:18,632] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:20:19,121] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-02 00:20:19,121] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:20:19,584] [DEBUG] [services.eye_service] BLINK detected (EAR=0.210)
+[2026-04-02 00:20:20,590] [DEBUG] [core.pipeline] Low FPS: 9.3
+[2026-04-02 00:20:22,125] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-02 00:20:22,125] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:22,988] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:20:25,330] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-02 00:20:25,330] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:20:25,330] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:20:25,330] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:20:25,330] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:20:25,479] [DEBUG] [core.pipeline] Low FPS: 9.8
+[2026-04-02 00:20:27,550] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:20:29,317] [DEBUG] [services.eye_service] BLINK detected (EAR=0.232)
+[2026-04-02 00:20:29,317] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:20:29,628] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:20:30,147] [DEBUG] [services.eye_service] BLINK detected (EAR=0.228)
+[2026-04-02 00:20:30,147] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:32,535] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:20:33,395] [DEBUG] [services.eye_service] BLINK detected (EAR=0.226)
+[2026-04-02 00:20:33,395] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:20:33,395] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:20:33,395] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:20:33,395] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:20:34,843] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:20:36,985] [DEBUG] [core.pipeline] Low FPS: 11.6
+[2026-04-02 00:20:37,341] [DEBUG] [services.eye_service] GAZE event: RIGHT
+[2026-04-02 00:20:38,289] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-02 00:20:38,289] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:20:39,288] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-02 00:20:39,296] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:41,395] [DEBUG] [services.eye_service] BLINK detected (EAR=0.221)
+[2026-04-02 00:20:41,397] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:20:41,397] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:20:41,397] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:20:41,397] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:20:41,801] [DEBUG] [core.pipeline] Low FPS: 10.7
+[2026-04-02 00:20:43,807] [DEBUG] [services.eye_service] BLINK detected (EAR=0.224)
+[2026-04-02 00:20:43,808] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:20:44,254] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:20:46,418] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:20:47,101] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:20:47,169] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:20:48,828] [DEBUG] [core.pipeline] Low FPS: 8.5
+[2026-04-02 00:20:51,445] [DEBUG] [core.pipeline] Low FPS: 8.6
+[2026-04-02 00:20:52,827] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:20:54,312] [DEBUG] [core.pipeline] Low FPS: 8.8
+[2026-04-02 00:20:55,633] [DEBUG] [services.eye_service] BLINK detected (EAR=0.214)
+[2026-04-02 00:20:55,633] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:20:57,426] [DEBUG] [core.pipeline] Low FPS: 6.8
+[2026-04-02 00:20:59,975] [DEBUG] [core.pipeline] Low FPS: 9.9
+[2026-04-02 00:21:00,820] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:21:02,041] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:21:03,383] [DEBUG] [services.eye_service] BLINK detected (EAR=0.218)
+[2026-04-02 00:21:03,383] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:21:03,385] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:21:03,385] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:21:03,385] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:21:04,136] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:21:05,721] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-02 00:21:05,721] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:21:06,234] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:21:06,416] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:21:07,395] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-02 00:21:07,395] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:21:08,847] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:21:10,820] [DEBUG] [services.eye_service] BLINK detected (EAR=0.222)
+[2026-04-02 00:21:10,820] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:21:10,820] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:21:10,820] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:21:10,820] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:21:11,512] [DEBUG] [core.pipeline] Low FPS: 9.7
+[2026-04-02 00:21:12,461] [DEBUG] [services.eye_service] BLINK detected (EAR=0.215)
+[2026-04-02 00:21:12,464] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:21:13,695] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:21:16,145] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:21:16,145] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT']
+[2026-04-02 00:21:16,576] [DEBUG] [core.pipeline] Low FPS: 8.9
+[2026-04-02 00:21:18,723] [DEBUG] [services.eye_service] BLINK detected (EAR=0.221)
+[2026-04-02 00:21:18,723] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT', 'BLINK']
+[2026-04-02 00:21:18,723] [INFO] [services.eye_service] Gesture score: 0.67
+[2026-04-02 00:21:18,723] [INFO] [core.state_machine] State: FACE_VERIFIED -> EYE_AUTH (Pavan)
+[2026-04-02 00:21:18,723] [INFO] [core.state_machine] State: EYE_AUTH -> UNLOCKED (Pavan)
+[2026-04-02 00:21:18,723] [INFO] [core.pipeline] 🔓 System UNLOCKED!
+[2026-04-02 00:21:19,616] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-02 00:21:20,022] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:21:23,729] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:21:23,729] [INFO] [core.state_machine] System reset to LOCKED
+[2026-04-02 00:21:24,291] [DEBUG] [core.pipeline] Low FPS: 3.9
+[2026-04-02 00:21:24,772] [DEBUG] [core.pipeline] Low FPS: 5.1
+[2026-04-02 00:21:25,381] [DEBUG] [core.pipeline] Low FPS: 2.7
+[2026-04-02 00:21:25,893] [DEBUG] [core.pipeline] Low FPS: 4.1
+[2026-04-02 00:21:26,017] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:21:26,458] [DEBUG] [core.pipeline] Low FPS: 3.6
+[2026-04-02 00:21:26,905] [DEBUG] [core.pipeline] Low FPS: 4.6
+[2026-04-02 00:21:27,451] [DEBUG] [core.pipeline] Low FPS: 3.0
+[2026-04-02 00:21:27,967] [DEBUG] [core.pipeline] Low FPS: 3.5
+[2026-04-02 00:21:28,442] [DEBUG] [core.pipeline] Low FPS: 4.0
+[2026-04-02 00:21:28,832] [DEBUG] [core.pipeline] Low FPS: 4.8
+[2026-04-02 00:21:29,275] [DEBUG] [core.pipeline] Low FPS: 4.6
+[2026-04-02 00:21:29,901] [DEBUG] [core.pipeline] Low FPS: 2.4
+[2026-04-02 00:21:30,743] [INFO] [services.face_service] Face verified: Pavan (distance=0.413)
+[2026-04-02 00:21:30,744] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-02 00:21:30,750] [DEBUG] [core.pipeline] Low FPS: 1.6
+[2026-04-02 00:21:30,942] [DEBUG] [core.pipeline] Low FPS: 13.1
+[2026-04-02 00:21:33,180] [DEBUG] [core.pipeline] Low FPS: 9.4
+[2026-04-02 00:21:33,230] [DEBUG] [services.eye_service] BLINK detected (EAR=0.218)
+[2026-04-02 00:21:33,230] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:21:34,463] [DEBUG] [services.eye_service] BLINK detected (EAR=0.224)
+[2026-04-02 00:21:34,463] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:21:34,737] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:21:35,007] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:21:35,007] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'LEFT']
+[2026-04-02 00:21:35,009] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:21:35,009] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:21:35,009] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:21:35,293] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:21:35,484] [DEBUG] [core.pipeline] Low FPS: 10.9
+[2026-04-02 00:21:35,554] [DEBUG] [services.eye_service] BLINK detected (EAR=0.213)
+[2026-04-02 00:21:37,347] [DEBUG] [services.eye_service] BLINK detected (EAR=0.254)
+[2026-04-02 00:21:37,349] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:21:37,648] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:21:37,958] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:21:39,635] [DEBUG] [services.eye_service] BLINK detected (EAR=0.212)
+[2026-04-02 00:21:39,635] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK']
+[2026-04-02 00:21:41,010] [DEBUG] [core.pipeline] Low FPS: 10.3
+[2026-04-02 00:21:41,473] [DEBUG] [services.eye_service] BLINK detected (EAR=0.216)
+[2026-04-02 00:21:41,473] [INFO] [services.eye_service] Sequence: ['BLINK', 'BLINK', 'BLINK']
+[2026-04-02 00:21:41,473] [INFO] [services.eye_service] Gesture score: 0.33
+[2026-04-02 00:21:41,473] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:21:41,473] [WARNING] [core.pipeline] Wrong gesture sequence. Reset.
+[2026-04-02 00:21:42,773] [DEBUG] [services.eye_service] BLINK detected (EAR=0.234)
+[2026-04-02 00:21:42,773] [INFO] [services.eye_service] Sequence: ['BLINK']
+[2026-04-02 00:21:43,074] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:21:43,327] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:21:43,378] [DEBUG] [services.eye_service] GAZE event: LEFT
+[2026-04-02 00:21:43,378] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT']
+[2026-04-02 00:21:46,021] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:21:46,051] [DEBUG] [services.eye_service] BLINK detected (EAR=0.211)
+[2026-04-02 00:21:46,051] [INFO] [services.eye_service] Sequence: ['BLINK', 'LEFT', 'BLINK']
+[2026-04-02 00:21:46,055] [INFO] [services.eye_service] Gesture score: 0.67
+[2026-04-02 00:21:46,055] [INFO] [core.state_machine] State: FACE_VERIFIED -> EYE_AUTH (Pavan)
+[2026-04-02 00:21:46,055] [INFO] [core.state_machine] State: EYE_AUTH -> UNLOCKED (Pavan)
+[2026-04-02 00:21:46,055] [INFO] [core.pipeline] 🔓 System UNLOCKED!
+[2026-04-02 00:21:51,073] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:21:51,073] [INFO] [core.state_machine] System reset to LOCKED
+[2026-04-02 00:21:51,727] [DEBUG] [core.pipeline] Low FPS: 2.3
+[2026-04-02 00:21:52,142] [DEBUG] [core.pipeline] Low FPS: 4.9
+[2026-04-02 00:21:53,343] [INFO] [services.face_service] Face verified: Pavan (distance=0.440)
+[2026-04-02 00:21:53,343] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-02 00:21:53,359] [DEBUG] [core.pipeline] Low FPS: 1.0
+[2026-04-02 00:21:55,397] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:21:56,599] [INFO] [main] Interrupted by user
+[2026-04-02 00:36:15,891] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED
+[2026-04-02 00:36:15,891] [WARNING] [core.state_machine] Invalid transition: State.FACE_VERIFIED -> State.UNLOCKED
+[2026-04-02 00:36:36,317] [INFO] [main] Starting authentication pipeline
+[2026-04-02 00:36:36,323] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 00:36:36,427] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 00:36:36,462] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 00:36:57,432] [INFO] [core.pipeline] Camera initialized
+[2026-04-02 00:36:57,432] [INFO] [core.pipeline] Auth pipeline running. Press ESC to quit.
+[2026-04-02 00:36:57,802] [DEBUG] [core.pipeline] Low FPS: 2.7
+[2026-04-02 00:36:57,912] [DEBUG] [core.pipeline] Low FPS: 9.1
+[2026-04-02 00:36:58,692] [DEBUG] [core.pipeline] Low FPS: 1.8
+[2026-04-02 00:36:58,958] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:36:59,540] [DEBUG] [core.pipeline] Low FPS: 1.8
+[2026-04-02 00:37:00,424] [DEBUG] [core.pipeline] Low FPS: 1.7
+[2026-04-02 00:37:00,591] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:37:01,257] [DEBUG] [core.pipeline] Low FPS: 1.7
+[2026-04-02 00:37:02,064] [DEBUG] [core.pipeline] Low FPS: 1.7
+[2026-04-02 00:37:02,872] [DEBUG] [core.pipeline] Low FPS: 1.8
+[2026-04-02 00:37:03,650] [DEBUG] [core.pipeline] Low FPS: 1.9
+[2026-04-02 00:37:05,409] [INFO] [services.face_service] Face verified: Pavan (distance=0.430)
+[2026-04-02 00:37:05,409] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-02 00:37:05,425] [DEBUG] [core.pipeline] Low FPS: 0.6
+[2026-04-02 00:37:05,601] [DEBUG] [core.pipeline] Low FPS: 5.7
+[2026-04-02 00:37:05,696] [DEBUG] [core.pipeline] Low FPS: 10.5
+[2026-04-02 00:37:05,775] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-02 00:37:05,855] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:37:05,937] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:06,025] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:37:06,120] [DEBUG] [core.pipeline] Low FPS: 10.5
+[2026-04-02 00:37:06,214] [DEBUG] [core.pipeline] Low FPS: 10.7
+[2026-04-02 00:37:06,287] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:06,375] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:37:06,465] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:37:06,547] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:06,625] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:37:06,710] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:37:06,789] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-02 00:37:06,860] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:37:06,954] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:37:07,025] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:37:07,099] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:37:07,237] [DEBUG] [core.pipeline] Low FPS: 7.2
+[2026-04-02 00:37:07,338] [DEBUG] [core.pipeline] Low FPS: 10.0
+[2026-04-02 00:37:07,473] [DEBUG] [core.pipeline] Low FPS: 7.4
+[2026-04-02 00:37:07,546] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:07,619] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:37:07,708] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:37:07,861] [DEBUG] [core.pipeline] Low FPS: 6.5
+[2026-04-02 00:37:07,931] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:37:08,018] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:37:08,093] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:37:08,175] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:08,273] [DEBUG] [core.pipeline] Low FPS: 10.2
+[2026-04-02 00:37:08,354] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:08,440] [DEBUG] [core.pipeline] Low FPS: 11.6
+[2026-04-02 00:37:08,543] [DEBUG] [core.pipeline] Low FPS: 9.7
+[2026-04-02 00:37:08,628] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:37:08,707] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-02 00:37:08,792] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:37:08,871] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-02 00:37:08,957] [DEBUG] [core.pipeline] Low FPS: 11.6
+[2026-04-02 00:37:09,048] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:37:09,129] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:09,212] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:37:09,289] [DEBUG] [core.pipeline] Low FPS: 12.9
+[2026-04-02 00:37:09,375] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:37:09,460] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:09,532] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:37:09,623] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:37:09,716] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:37:09,804] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:37:09,892] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:37:09,972] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:37:10,054] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:37:10,142] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:37:10,224] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:10,318] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:37:10,399] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:37:10,488] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:37:10,568] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:37:10,657] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:37:10,734] [DEBUG] [core.pipeline] Low FPS: 12.9
+[2026-04-02 00:37:10,809] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:37:10,906] [DEBUG] [core.pipeline] Low FPS: 10.4
+[2026-04-02 00:37:11,006] [DEBUG] [core.pipeline] Low FPS: 10.0
+[2026-04-02 00:37:11,080] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:11,153] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:37:11,235] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:11,307] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:37:11,392] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:11,472] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:37:11,550] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:37:11,635] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:37:11,709] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:37:11,785] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:37:11,871] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:37:11,952] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:37:12,033] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:12,224] [DEBUG] [core.pipeline] Low FPS: 5.2
+[2026-04-02 00:37:12,297] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:37:12,383] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:37:12,472] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:37:12,552] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:37:12,626] [DEBUG] [core.pipeline] Low FPS: 13.4
+[2026-04-02 00:37:12,720] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:37:12,802] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:12,885] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:37:12,958] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:13,035] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:37:13,112] [DEBUG] [core.pipeline] Low FPS: 13.1
+[2026-04-02 00:37:13,182] [DEBUG] [core.pipeline] Low FPS: 14.2
+[2026-04-02 00:37:13,272] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:37:13,377] [DEBUG] [core.pipeline] Low FPS: 9.6
+[2026-04-02 00:37:13,521] [DEBUG] [core.pipeline] Low FPS: 6.9
+[2026-04-02 00:37:13,605] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:37:13,688] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:37:13,763] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:37:13,849] [DEBUG] [core.pipeline] Low FPS: 11.6
+[2026-04-02 00:37:13,922] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:14,031] [DEBUG] [core.pipeline] Low FPS: 9.2
+[2026-04-02 00:37:14,140] [DEBUG] [core.pipeline] Low FPS: 9.2
+[2026-04-02 00:37:14,224] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:14,305] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:14,375] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:37:14,463] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:37:14,574] [DEBUG] [core.pipeline] Low FPS: 9.0
+[2026-04-02 00:37:14,655] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:37:14,726] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:37:14,804] [DEBUG] [core.pipeline] Low FPS: 12.8
+[2026-04-02 00:37:14,885] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:37:14,973] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:37:15,055] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:37:15,129] [DEBUG] [core.pipeline] Low FPS: 13.4
+[2026-04-02 00:37:15,204] [DEBUG] [core.pipeline] Low FPS: 13.4
+[2026-04-02 00:37:15,279] [DEBUG] [core.pipeline] Low FPS: 13.4
+[2026-04-02 00:37:15,361] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:37:15,435] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:37:15,502] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:37:15,583] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:15,721] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:37:15,817] [DEBUG] [core.pipeline] Low FPS: 10.4
+[2026-04-02 00:37:15,907] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:37:16,110] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:37:16,186] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:37:16,268] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:16,351] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:37:16,432] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:37:16,516] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:16,597] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:16,672] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:37:16,755] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:16,840] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:37:16,934] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:37:17,014] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:37:17,082] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:37:17,156] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:17,229] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:37:17,310] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:17,393] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:37:17,470] [DEBUG] [core.pipeline] Low FPS: 13.1
+[2026-04-02 00:37:17,552] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:17,635] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:37:17,723] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:37:17,820] [DEBUG] [core.pipeline] Low FPS: 10.3
+[2026-04-02 00:37:17,904] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:17,993] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:37:18,097] [DEBUG] [core.pipeline] Low FPS: 9.6
+[2026-04-02 00:37:18,181] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:18,251] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:37:18,334] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:37:18,415] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:18,506] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:37:18,596] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:37:18,680] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:18,753] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:18,898] [DEBUG] [core.pipeline] Low FPS: 6.9
+[2026-04-02 00:37:18,982] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:19,066] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:19,141] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:37:19,234] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:37:19,304] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:37:19,383] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:37:19,460] [DEBUG] [core.pipeline] Low FPS: 12.8
+[2026-04-02 00:37:19,543] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:37:19,632] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:37:19,717] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:37:19,798] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:19,890] [DEBUG] [core.pipeline] Low FPS: 10.9
+[2026-04-02 00:37:19,965] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:37:20,047] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:20,137] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:37:20,221] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:37:20,304] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:20,372] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:37:20,455] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:20,590] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:37:20,658] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:37:20,732] [DEBUG] [core.pipeline] Low FPS: 13.4
+[2026-04-02 00:37:20,871] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:37:20,947] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:37:21,016] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:37:21,113] [DEBUG] [core.pipeline] Low FPS: 10.3
+[2026-04-02 00:37:21,242] [DEBUG] [core.pipeline] Low FPS: 7.8
+[2026-04-02 00:37:21,330] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:37:21,407] [DEBUG] [core.pipeline] Low FPS: 13.1
+[2026-04-02 00:37:21,497] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:37:21,585] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:37:21,656] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:37:21,737] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:21,869] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:37:21,941] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:37:22,075] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:37:22,148] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:22,222] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:37:22,309] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:37:22,387] [DEBUG] [core.pipeline] Low FPS: 12.8
+[2026-04-02 00:37:22,460] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:37:22,548] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:37:22,632] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:22,739] [DEBUG] [core.pipeline] Low FPS: 9.4
+[2026-04-02 00:37:22,821] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:37:22,890] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:37:23,165] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:37:23,242] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:37:23,322] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:23,404] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:23,575] [DEBUG] [core.pipeline] Low FPS: 9.6
+[2026-04-02 00:37:23,659] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:37:23,782] [DEBUG] [core.pipeline] Low FPS: 8.1
+[2026-04-02 00:37:24,442] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:37:24,686] [DEBUG] [core.pipeline] Low FPS: 8.7
+[2026-04-02 00:37:25,559] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:37:25,631] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:37:25,879] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:37:27,713] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:37:28,330] [DEBUG] [core.pipeline] Low FPS: 10.5
+[2026-04-02 00:37:29,305] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:37:29,629] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:37:29,699] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:37:30,138] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:37:30,205] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:37:31,040] [DEBUG] [core.pipeline] Low FPS: 10.4
+[2026-04-02 00:37:31,592] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:37:32,373] [DEBUG] [core.pipeline] Low FPS: 8.3
+[2026-04-02 00:37:32,917] [DEBUG] [core.pipeline] Low FPS: 10.7
+[2026-04-02 00:37:33,015] [DEBUG] [core.pipeline] Low FPS: 10.2
+[2026-04-02 00:37:33,095] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:37:33,189] [DEBUG] [core.pipeline] Low FPS: 10.7
+[2026-04-02 00:37:33,285] [DEBUG] [core.pipeline] Low FPS: 10.4
+[2026-04-02 00:37:33,388] [DEBUG] [core.pipeline] Low FPS: 9.7
+[2026-04-02 00:37:33,470] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:33,553] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:37:33,642] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:37:33,721] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-02 00:37:33,812] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:37:33,883] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:37:33,953] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:37:34,027] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:37:34,214] [DEBUG] [core.pipeline] Low FPS: 8.1
+[2026-04-02 00:37:34,296] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:34,504] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:37:34,582] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:37:34,784] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:37:34,866] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:34,941] [DEBUG] [core.pipeline] Low FPS: 13.4
+[2026-04-02 00:37:35,017] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:37:35,094] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:37:35,258] [DEBUG] [core.pipeline] Low FPS: 6.1
+[2026-04-02 00:37:35,340] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:35,483] [DEBUG] [core.pipeline] Low FPS: 7.0
+[2026-04-02 00:37:35,659] [DEBUG] [core.pipeline] Low FPS: 5.7
+[2026-04-02 00:37:35,757] [DEBUG] [core.pipeline] Low FPS: 10.3
+[2026-04-02 00:37:35,844] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:37:35,929] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:37:36,030] [DEBUG] [core.pipeline] Low FPS: 9.9
+[2026-04-02 00:37:36,126] [DEBUG] [core.pipeline] Low FPS: 10.5
+[2026-04-02 00:37:36,203] [DEBUG] [core.pipeline] Low FPS: 12.9
+[2026-04-02 00:37:36,282] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-02 00:37:36,359] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:37:36,427] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:37:36,557] [DEBUG] [core.pipeline] Low FPS: 7.7
+[2026-04-02 00:37:36,642] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:37:36,725] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:37:36,802] [DEBUG] [core.pipeline] Low FPS: 13.1
+[2026-04-02 00:37:36,887] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:37:36,991] [DEBUG] [core.pipeline] Low FPS: 9.7
+[2026-04-02 00:37:37,063] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:37:37,139] [DEBUG] [core.pipeline] Low FPS: 13.1
+[2026-04-02 00:37:37,212] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:37:37,281] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:37:37,354] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:37,438] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:37:37,520] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:37:37,597] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:37:37,673] [DEBUG] [core.pipeline] Low FPS: 13.1
+[2026-04-02 00:37:37,754] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:37:37,834] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:37:37,916] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:37,991] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:37:38,069] [DEBUG] [core.pipeline] Low FPS: 12.8
+[2026-04-02 00:37:38,168] [DEBUG] [core.pipeline] Low FPS: 10.1
+[2026-04-02 00:37:38,247] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:37:38,372] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:37:38,448] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:37:38,532] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:37:38,625] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:37:38,711] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:37:38,800] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:37:38,877] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:37:38,963] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:37:39,049] [DEBUG] [core.pipeline] Low FPS: 11.6
+[2026-04-02 00:37:39,151] [DEBUG] [core.pipeline] Low FPS: 9.8
+[2026-04-02 00:37:39,230] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:37:39,352] [DEBUG] [core.pipeline] Low FPS: 8.2
+[2026-04-02 00:37:39,431] [DEBUG] [core.pipeline] Low FPS: 12.6
+[2026-04-02 00:37:39,501] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:37:39,571] [DEBUG] [core.pipeline] Low FPS: 14.2
+[2026-04-02 00:37:39,650] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:37:39,725] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:37:39,796] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:37:39,876] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:37:39,948] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:37:40,025] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:37:40,127] [DEBUG] [core.pipeline] Low FPS: 9.7
+[2026-04-02 00:37:40,341] [DEBUG] [core.pipeline] Low FPS: 4.7
+[2026-04-02 00:37:40,501] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:37:40,610] [DEBUG] [core.pipeline] Low FPS: 9.2
+[2026-04-02 00:37:40,692] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:37:40,851] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:37:41,080] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:37:41,147] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:37:41,683] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:37:42,230] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:37:42,487] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:37:42,563] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:37:43,427] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:43,497] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:37:43,566] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:37:44,392] [DEBUG] [core.pipeline] Low FPS: 7.0
+[2026-04-02 00:37:44,460] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:37:45,233] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:37:45,854] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:37:47,047] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:37:47,115] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:37:48,034] [DEBUG] [core.pipeline] Low FPS: 9.1
+[2026-04-02 00:37:48,360] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:37:49,161] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:37:49,793] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:37:51,500] [DEBUG] [core.pipeline] Low FPS: 7.5
+[2026-04-02 00:37:52,162] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:37:52,231] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:37:55,312] [DEBUG] [core.pipeline] Low FPS: 7.8
+[2026-04-02 00:37:56,211] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:37:56,936] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:37:57,280] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:37:57,737] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:37:58,013] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:37:58,227] [DEBUG] [services.eye_service] HEAD gesture: NOD
+[2026-04-02 00:37:58,241] [INFO] [services.eye_service] Sequence: ['NOD']
+[2026-04-02 00:37:58,552] [DEBUG] [core.pipeline] Low FPS: 13.1
+[2026-04-02 00:37:58,977] [DEBUG] [core.pipeline] Low FPS: 8.0
+[2026-04-02 00:38:00,109] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:02,207] [DEBUG] [core.pipeline] Low FPS: 8.2
+[2026-04-02 00:38:03,428] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:38:03,501] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:38:03,571] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:38:03,637] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:03,706] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:38:03,774] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:38:04,301] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:38:04,369] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:38:05,353] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:38:05,606] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:05,673] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:05,751] [DEBUG] [core.pipeline] Low FPS: 12.8
+[2026-04-02 00:38:05,928] [DEBUG] [core.pipeline] Low FPS: 12.8
+[2026-04-02 00:38:06,252] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:06,332] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:38:08,322] [DEBUG] [core.pipeline] Low FPS: 9.2
+[2026-04-02 00:38:08,940] [DEBUG] [services.eye_service] HAND gesture confirmed: OPEN_PALM
+[2026-04-02 00:38:08,940] [INFO] [services.eye_service] Sequence: ['NOD', 'OPEN_PALM']
+[2026-04-02 00:38:09,831] [DEBUG] [core.pipeline] Low FPS: 7.7
+[2026-04-02 00:38:12,153] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:38:13,343] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:38:13,459] [DEBUG] [core.pipeline] Low FPS: 8.6
+[2026-04-02 00:38:13,533] [DEBUG] [core.pipeline] Low FPS: 13.4
+[2026-04-02 00:38:15,552] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:38:15,779] [DEBUG] [services.eye_service] HAND gesture confirmed: THUMBS_UP
+[2026-04-02 00:38:15,779] [INFO] [services.eye_service] Sequence: ['NOD', 'OPEN_PALM', 'THUMBS_UP']
+[2026-04-02 00:38:15,779] [INFO] [services.eye_service] Gesture score: 0.67
+[2026-04-02 00:38:15,779] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:38:15,787] [WARNING] [core.pipeline] Wrong sequence. Reset.
+[2026-04-02 00:38:15,947] [DEBUG] [services.eye_service] HAND gesture confirmed: THUMBS_UP
+[2026-04-02 00:38:15,947] [INFO] [services.eye_service] Sequence: ['THUMBS_UP']
+[2026-04-02 00:38:16,789] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:38:17,471] [DEBUG] [core.pipeline] Low FPS: 7.0
+[2026-04-02 00:38:17,541] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:38:18,658] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:38:18,726] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:38:19,217] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:38:19,290] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:38:20,201] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:38:20,273] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:38:21,229] [DEBUG] [core.pipeline] Low FPS: 6.8
+[2026-04-02 00:38:21,649] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:38:21,957] [DEBUG] [core.pipeline] Low FPS: 11.6
+[2026-04-02 00:38:22,045] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:38:22,261] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:38:22,350] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:38:22,419] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:38:22,808] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:38:23,100] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:38:23,590] [DEBUG] [services.eye_service] HAND gesture confirmed: THUMBS_UP
+[2026-04-02 00:38:23,590] [INFO] [services.eye_service] Sequence: ['THUMBS_UP', 'THUMBS_UP']
+[2026-04-02 00:38:25,337] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:38:25,963] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:26,033] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:38:26,355] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:38:27,534] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:38:28,658] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:38:28,990] [DEBUG] [core.pipeline] Low FPS: 8.4
+[2026-04-02 00:38:29,147] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:38:29,460] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:38:29,527] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:29,594] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:29,901] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:30,535] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:38:30,609] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:38:31,094] [DEBUG] [core.pipeline] Low FPS: 14.2
+[2026-04-02 00:38:32,681] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:32,823] [DEBUG] [core.pipeline] Low FPS: 7.0
+[2026-04-02 00:38:33,319] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:38:33,825] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:38:33,900] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:38:34,034] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:34,104] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:38:34,173] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:38:34,241] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:38:34,318] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:38:35,159] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:38:35,332] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:38:35,399] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:38:35,711] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:38:36,000] [DEBUG] [services.eye_service] DOUBLE_BLINK detected
+[2026-04-02 00:38:36,037] [INFO] [services.eye_service] Sequence: ['THUMBS_UP', 'THUMBS_UP', 'DOUBLE_BLINK']
+[2026-04-02 00:38:36,038] [INFO] [services.eye_service] Gesture score: 0.67
+[2026-04-02 00:38:36,038] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:38:36,038] [WARNING] [core.pipeline] Wrong sequence. Reset.
+[2026-04-02 00:38:36,435] [DEBUG] [core.pipeline] Low FPS: 9.5
+[2026-04-02 00:38:36,502] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:38:36,958] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:38:37,795] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:38:37,992] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:38:38,651] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:38:38,721] [DEBUG] [core.pipeline] Low FPS: 14.2
+[2026-04-02 00:38:40,156] [DEBUG] [core.pipeline] Low FPS: 7.3
+[2026-04-02 00:38:40,472] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:38:41,177] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:38:42,089] [DEBUG] [services.eye_service] HEAD gesture: NOD
+[2026-04-02 00:38:42,127] [INFO] [services.eye_service] Sequence: ['NOD']
+[2026-04-02 00:38:42,465] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:38:44,004] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:38:44,179] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:38:47,010] [DEBUG] [core.pipeline] Low FPS: 7.4
+[2026-04-02 00:38:50,522] [DEBUG] [core.pipeline] Low FPS: 8.8
+[2026-04-02 00:38:51,488] [DEBUG] [services.eye_service] DOUBLE_BLINK detected
+[2026-04-02 00:38:51,513] [INFO] [services.eye_service] Sequence: ['NOD', 'DOUBLE_BLINK']
+[2026-04-02 00:38:55,230] [DEBUG] [core.pipeline] Low FPS: 8.0
+[2026-04-02 00:38:57,342] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:38:59,205] [DEBUG] [core.pipeline] Low FPS: 7.6
+[2026-04-02 00:38:59,361] [DEBUG] [services.eye_service] DOUBLE_BLINK detected
+[2026-04-02 00:38:59,377] [INFO] [services.eye_service] Sequence: ['NOD', 'DOUBLE_BLINK', 'DOUBLE_BLINK']
+[2026-04-02 00:38:59,377] [INFO] [services.eye_service] Gesture score: 0.67
+[2026-04-02 00:38:59,379] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:38:59,379] [WARNING] [core.pipeline] Wrong sequence. Reset.
+[2026-04-02 00:39:00,071] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:39:01,525] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:39:01,946] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:39:02,071] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:39:02,156] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:39:02,249] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:39:02,342] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:39:02,420] [DEBUG] [core.pipeline] Low FPS: 12.8
+[2026-04-02 00:39:02,506] [DEBUG] [core.pipeline] Low FPS: 11.6
+[2026-04-02 00:39:02,582] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:39:02,918] [DEBUG] [core.pipeline] Low FPS: 10.0
+[2026-04-02 00:39:03,180] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:39:03,250] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:39:03,336] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:39:03,425] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:39:03,501] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:39:03,829] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:39:03,911] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:39:03,992] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:04,338] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:04,538] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:39:04,995] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:05,065] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:39:05,156] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:39:05,708] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:05,790] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:39:05,925] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:39:06,004] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:39:07,317] [DEBUG] [core.pipeline] Low FPS: 8.8
+[2026-04-02 00:39:07,385] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:07,462] [DEBUG] [services.eye_service] HEAD gesture: NOD
+[2026-04-02 00:39:07,487] [INFO] [services.eye_service] Sequence: ['NOD']
+[2026-04-02 00:39:09,544] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:39:09,704] [DEBUG] [services.eye_service] DOUBLE_BLINK detected
+[2026-04-02 00:39:09,734] [INFO] [services.eye_service] Sequence: ['NOD', 'DOUBLE_BLINK']
+[2026-04-02 00:39:11,155] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:39:13,425] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:39:13,895] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:39:14,792] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:39:16,426] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:39:17,186] [DEBUG] [services.eye_service] DOUBLE_BLINK detected
+[2026-04-02 00:39:17,212] [INFO] [services.eye_service] Sequence: ['NOD', 'DOUBLE_BLINK', 'DOUBLE_BLINK']
+[2026-04-02 00:39:17,218] [INFO] [services.eye_service] Gesture score: 0.67
+[2026-04-02 00:39:17,218] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:39:17,218] [WARNING] [core.pipeline] Wrong sequence. Reset.
+[2026-04-02 00:39:17,300] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:39:18,425] [DEBUG] [core.pipeline] Low FPS: 8.5
+[2026-04-02 00:39:18,494] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:39:20,200] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:39:20,270] [DEBUG] [core.pipeline] Low FPS: 14.2
+[2026-04-02 00:39:21,597] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:39:21,618] [DEBUG] [services.eye_service] HEAD gesture: NOD
+[2026-04-02 00:39:21,652] [INFO] [services.eye_service] Sequence: ['NOD']
+[2026-04-02 00:39:21,949] [DEBUG] [core.pipeline] Low FPS: 8.5
+[2026-04-02 00:39:22,521] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:39:23,189] [DEBUG] [services.eye_service] HAND gesture confirmed: THUMBS_UP
+[2026-04-02 00:39:23,189] [INFO] [services.eye_service] Sequence: ['NOD', 'THUMBS_UP']
+[2026-04-02 00:39:23,293] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:39:25,371] [DEBUG] [services.eye_service] DOUBLE_BLINK detected
+[2026-04-02 00:39:25,402] [INFO] [services.eye_service] Sequence: ['NOD', 'THUMBS_UP', 'DOUBLE_BLINK']
+[2026-04-02 00:39:25,402] [INFO] [services.eye_service] Gesture score: 1.00
+[2026-04-02 00:39:25,410] [INFO] [core.state_machine] State: FACE_VERIFIED -> EYE_AUTH (Pavan)
+[2026-04-02 00:39:25,410] [INFO] [core.state_machine] State: EYE_AUTH -> UNLOCKED (Pavan)
+[2026-04-02 00:39:25,410] [INFO] [core.pipeline] System UNLOCKED
+[2026-04-02 00:39:25,424] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:39:30,441] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:39:30,442] [INFO] [core.state_machine] System reset to LOCKED
+[2026-04-02 00:39:31,388] [INFO] [services.face_service] Face verified: Pavan (distance=0.401)
+[2026-04-02 00:39:31,388] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-02 00:39:31,403] [DEBUG] [core.pipeline] Low FPS: 1.2
+[2026-04-02 00:39:31,536] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:39:32,150] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:39:32,217] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:39:32,361] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:39:33,083] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:39:33,150] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:39:33,439] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:39:34,317] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:34,385] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:39:35,849] [DEBUG] [core.pipeline] Low FPS: 9.9
+[2026-04-02 00:39:36,503] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:39:36,570] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:39:37,291] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:38,110] [DEBUG] [core.pipeline] Low FPS: 14.6
+[2026-04-02 00:39:38,178] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:38,912] [DEBUG] [core.pipeline] Low FPS: 11.9
+[2026-04-02 00:39:39,004] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:39:39,072] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:39,722] [DEBUG] [core.pipeline] Low FPS: 6.9
+[2026-04-02 00:39:39,790] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:41,142] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:39:42,304] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:39:42,372] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:43,377] [DEBUG] [core.pipeline] Low FPS: 7.1
+[2026-04-02 00:39:43,749] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:39:44,713] [DEBUG] [core.pipeline] Low FPS: 14.9
+[2026-04-02 00:39:44,783] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:39:45,116] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:39:45,184] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:39:45,560] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:39:45,644] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:39:45,731] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:39:45,821] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:39:45,902] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:46,002] [DEBUG] [core.pipeline] Low FPS: 10.1
+[2026-04-02 00:39:46,094] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:39:46,165] [DEBUG] [core.pipeline] Low FPS: 14.1
+[2026-04-02 00:39:46,611] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:39:46,705] [DEBUG] [core.pipeline] Low FPS: 10.7
+[2026-04-02 00:39:46,838] [DEBUG] [core.pipeline] Low FPS: 7.5
+[2026-04-02 00:39:46,931] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:39:47,050] [DEBUG] [core.pipeline] Low FPS: 8.4
+[2026-04-02 00:39:47,155] [DEBUG] [core.pipeline] Low FPS: 9.5
+[2026-04-02 00:39:47,261] [DEBUG] [core.pipeline] Low FPS: 9.4
+[2026-04-02 00:39:47,364] [DEBUG] [core.pipeline] Low FPS: 9.7
+[2026-04-02 00:39:47,567] [DEBUG] [core.pipeline] Low FPS: 4.9
+[2026-04-02 00:39:47,679] [DEBUG] [core.pipeline] Low FPS: 9.0
+[2026-04-02 00:39:47,782] [DEBUG] [core.pipeline] Low FPS: 9.8
+[2026-04-02 00:39:47,893] [DEBUG] [core.pipeline] Low FPS: 8.9
+[2026-04-02 00:39:48,014] [DEBUG] [core.pipeline] Low FPS: 8.3
+[2026-04-02 00:39:48,127] [DEBUG] [core.pipeline] Low FPS: 8.9
+[2026-04-02 00:39:48,247] [DEBUG] [core.pipeline] Low FPS: 8.3
+[2026-04-02 00:39:48,365] [DEBUG] [core.pipeline] Low FPS: 8.5
+[2026-04-02 00:39:48,493] [DEBUG] [core.pipeline] Low FPS: 7.8
+[2026-04-02 00:39:48,612] [DEBUG] [core.pipeline] Low FPS: 8.4
+[2026-04-02 00:39:48,694] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:39:48,809] [DEBUG] [core.pipeline] Low FPS: 8.7
+[2026-04-02 00:39:48,897] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:39:48,993] [DEBUG] [core.pipeline] Low FPS: 10.4
+[2026-04-02 00:39:49,098] [DEBUG] [core.pipeline] Low FPS: 9.5
+[2026-04-02 00:39:49,198] [DEBUG] [core.pipeline] Low FPS: 10.0
+[2026-04-02 00:39:49,278] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:39:49,394] [DEBUG] [core.pipeline] Low FPS: 8.7
+[2026-04-02 00:39:49,466] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:39:49,540] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:39:49,607] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:39:49,683] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:39:49,751] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:49,863] [DEBUG] [core.pipeline] Low FPS: 9.0
+[2026-04-02 00:39:49,958] [DEBUG] [core.pipeline] Low FPS: 10.4
+[2026-04-02 00:39:50,031] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:39:50,166] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:39:50,247] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:50,343] [DEBUG] [core.pipeline] Low FPS: 10.4
+[2026-04-02 00:39:50,447] [DEBUG] [core.pipeline] Low FPS: 9.6
+[2026-04-02 00:39:50,544] [DEBUG] [core.pipeline] Low FPS: 10.3
+[2026-04-02 00:39:50,616] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:39:50,824] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:39:50,913] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:39:50,994] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:51,077] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:39:51,165] [DEBUG] [core.pipeline] Low FPS: 11.3
+[2026-04-02 00:39:51,239] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:39:51,315] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:39:51,396] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:51,477] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:51,544] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:39:51,665] [DEBUG] [core.pipeline] Low FPS: 8.3
+[2026-04-02 00:39:51,760] [DEBUG] [core.pipeline] Low FPS: 10.6
+[2026-04-02 00:39:51,895] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:39:51,981] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:39:52,062] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:39:52,200] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:39:52,313] [DEBUG] [core.pipeline] Low FPS: 8.9
+[2026-04-02 00:39:52,393] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:39:52,465] [DEBUG] [core.pipeline] Low FPS: 13.9
+[2026-04-02 00:39:52,532] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:52,613] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:39:52,698] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:39:52,780] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:39:52,864] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:39:52,939] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:39:53,026] [DEBUG] [core.pipeline] Low FPS: 11.6
+[2026-04-02 00:39:53,099] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:39:53,174] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:39:53,257] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:53,332] [DEBUG] [core.pipeline] Low FPS: 13.2
+[2026-04-02 00:39:53,416] [DEBUG] [core.pipeline] Low FPS: 11.8
+[2026-04-02 00:39:53,512] [DEBUG] [core.pipeline] Low FPS: 10.5
+[2026-04-02 00:39:53,592] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:39:53,728] [DEBUG] [core.pipeline] Low FPS: 7.3
+[2026-04-02 00:39:53,810] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:53,890] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:39:53,997] [DEBUG] [core.pipeline] Low FPS: 9.4
+[2026-04-02 00:39:54,080] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:39:54,160] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:39:54,243] [DEBUG] [core.pipeline] Low FPS: 12.1
+[2026-04-02 00:39:54,331] [DEBUG] [core.pipeline] Low FPS: 11.4
+[2026-04-02 00:39:54,408] [DEBUG] [core.pipeline] Low FPS: 13.0
+[2026-04-02 00:39:54,498] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:39:54,577] [DEBUG] [core.pipeline] Low FPS: 12.7
+[2026-04-02 00:39:54,684] [DEBUG] [core.pipeline] Low FPS: 9.5
+[2026-04-02 00:39:54,762] [DEBUG] [core.pipeline] Low FPS: 12.5
+[2026-04-02 00:39:54,912] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:39:54,983] [DEBUG] [core.pipeline] Low FPS: 14.2
+[2026-04-02 00:39:55,061] [DEBUG] [core.pipeline] Low FPS: 12.8
+[2026-04-02 00:39:55,133] [DEBUG] [core.pipeline] Low FPS: 13.8
+[2026-04-02 00:39:55,233] [DEBUG] [core.pipeline] Low FPS: 10.0
+[2026-04-02 00:39:55,345] [DEBUG] [core.pipeline] Low FPS: 8.9
+[2026-04-02 00:39:55,428] [DEBUG] [core.pipeline] Low FPS: 12.0
+[2026-04-02 00:39:55,520] [DEBUG] [core.pipeline] Low FPS: 10.9
+[2026-04-02 00:39:55,587] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:39:55,655] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:39:55,750] [DEBUG] [core.pipeline] Low FPS: 10.5
+[2026-04-02 00:39:55,832] [DEBUG] [core.pipeline] Low FPS: 12.2
+[2026-04-02 00:39:56,321] [DEBUG] [core.pipeline] Low FPS: 14.3
+[2026-04-02 00:39:56,415] [DEBUG] [core.pipeline] Low FPS: 10.7
+[2026-04-02 00:39:56,504] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:39:56,572] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:39:56,640] [DEBUG] [core.pipeline] Low FPS: 14.7
+[2026-04-02 00:39:56,915] [DEBUG] [core.pipeline] Low FPS: 3.6
+[2026-04-02 00:39:57,050] [DEBUG] [core.pipeline] Low FPS: 7.4
+[2026-04-02 00:39:57,132] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:39:57,205] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:39:57,792] [DEBUG] [core.pipeline] Low FPS: 3.3
+[2026-04-02 00:39:57,916] [DEBUG] [core.pipeline] Low FPS: 8.0
+[2026-04-02 00:39:57,985] [DEBUG] [core.pipeline] Low FPS: 14.5
+[2026-04-02 00:39:58,177] [DEBUG] [core.pipeline] Low FPS: 5.2
+[2026-04-02 00:39:58,289] [DEBUG] [core.pipeline] Low FPS: 8.9
+[2026-04-02 00:39:58,588] [DEBUG] [core.pipeline] Low FPS: 4.5
+[2026-04-02 00:39:58,717] [DEBUG] [core.pipeline] Low FPS: 7.8
+[2026-04-02 00:39:58,976] [DEBUG] [core.pipeline] Low FPS: 4.8
+[2026-04-02 00:39:59,114] [DEBUG] [core.pipeline] Low FPS: 7.3
+[2026-04-02 00:39:59,188] [DEBUG] [core.pipeline] Low FPS: 13.5
+[2026-04-02 00:39:59,397] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:39:59,559] [DEBUG] [core.pipeline] Low FPS: 9.6
+[2026-04-02 00:39:59,757] [DEBUG] [core.pipeline] Low FPS: 11.2
+[2026-04-02 00:39:59,848] [DEBUG] [core.pipeline] Low FPS: 11.0
+[2026-04-02 00:40:00,046] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:40:00,748] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:40:00,829] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:40:00,916] [DEBUG] [core.pipeline] Low FPS: 11.5
+[2026-04-02 00:40:00,997] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:40:01,078] [DEBUG] [core.pipeline] Low FPS: 12.3
+[2026-04-02 00:40:01,191] [DEBUG] [core.pipeline] Low FPS: 8.9
+[2026-04-02 00:40:01,281] [DEBUG] [core.pipeline] Low FPS: 11.1
+[2026-04-02 00:40:01,367] [DEBUG] [core.pipeline] Low FPS: 11.7
+[2026-04-02 00:40:01,505] [INFO] [main] Interrupted by user
+[2026-04-02 00:51:53,525] [INFO] [services.add_face] New face enrolled: Pavan
+[2026-04-02 00:52:19,285] [INFO] [main] Starting authentication pipeline
+[2026-04-02 00:52:19,289] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 00:52:19,308] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 00:52:19,325] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 00:52:36,585] [INFO] [core.pipeline] Camera initialized
+[2026-04-02 00:52:36,585] [INFO] [core.pipeline] Auth pipeline running. Press ESC to quit.
+[2026-04-02 00:52:36,835] [DEBUG] [core.pipeline] Low FPS: 4.0
+[2026-04-02 00:52:36,927] [DEBUG] [core.pipeline] Low FPS: 10.8
+[2026-04-02 00:52:37,473] [DEBUG] [core.pipeline] Low FPS: 2.8
+[2026-04-02 00:52:37,654] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:52:38,123] [DEBUG] [core.pipeline] Low FPS: 2.7
+[2026-04-02 00:52:38,639] [DEBUG] [core.pipeline] Low FPS: 3.6
+[2026-04-02 00:52:39,273] [DEBUG] [core.pipeline] Low FPS: 2.8
+[2026-04-02 00:52:39,844] [DEBUG] [core.pipeline] Low FPS: 3.1
+[2026-04-02 00:52:40,354] [DEBUG] [core.pipeline] Low FPS: 3.4
+[2026-04-02 00:52:40,949] [DEBUG] [core.pipeline] Low FPS: 2.8
+[2026-04-02 00:52:41,463] [DEBUG] [core.pipeline] Low FPS: 4.4
+[2026-04-02 00:52:42,123] [DEBUG] [core.pipeline] Low FPS: 2.8
+[2026-04-02 00:52:42,733] [DEBUG] [core.pipeline] Low FPS: 3.0
+[2026-04-02 00:52:43,659] [INFO] [services.face_service] Face verified: Pavan (distance=0.217)
+[2026-04-02 00:52:43,659] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED (Pavan)
+[2026-04-02 00:52:43,672] [DEBUG] [core.pipeline] Low FPS: 1.4
+[2026-04-02 00:52:43,882] [DEBUG] [core.pipeline] Low FPS: 4.8
+[2026-04-02 00:52:44,226] [DEBUG] [core.pipeline] Low FPS: 14.8
+[2026-04-02 00:52:45,060] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:52:48,196] [DEBUG] [core.pipeline] Low FPS: 7.7
+[2026-04-02 00:52:49,502] [DEBUG] [core.pipeline] Low FPS: 13.7
+[2026-04-02 00:52:50,283] [DEBUG] [services.eye_service] HEAD gesture: NOD
+[2026-04-02 00:52:50,317] [INFO] [services.eye_service] Sequence: ['NOD']
+[2026-04-02 00:52:51,838] [DEBUG] [core.pipeline] Low FPS: 10.9
+[2026-04-02 00:52:51,956] [DEBUG] [core.pipeline] Low FPS: 14.2
+[2026-04-02 00:52:52,433] [DEBUG] [core.pipeline] Low FPS: 7.3
+[2026-04-02 00:52:56,638] [DEBUG] [core.pipeline] Low FPS: 14.0
+[2026-04-02 00:52:57,260] [DEBUG] [services.eye_service] HAND gesture confirmed: THUMBS_UP
+[2026-04-02 00:52:57,260] [INFO] [services.eye_service] Sequence: ['NOD', 'THUMBS_UP']
+[2026-04-02 00:52:58,806] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:52:59,373] [DEBUG] [core.pipeline] Low FPS: 15.0
+[2026-04-02 00:52:59,854] [DEBUG] [core.pipeline] Low FPS: 12.4
+[2026-04-02 00:53:00,512] [DEBUG] [core.pipeline] Low FPS: 13.6
+[2026-04-02 00:53:00,532] [DEBUG] [services.eye_service] DOUBLE_BLINK detected
+[2026-04-02 00:53:00,575] [INFO] [services.eye_service] Sequence: ['NOD', 'THUMBS_UP', 'DOUBLE_BLINK']
+[2026-04-02 00:53:00,576] [INFO] [services.eye_service] Gesture score: 1.00
+[2026-04-02 00:53:00,577] [INFO] [core.state_machine] State: FACE_VERIFIED -> EYE_AUTH (Pavan)
+[2026-04-02 00:53:00,577] [INFO] [core.state_machine] State: EYE_AUTH -> UNLOCKED (Pavan)
+[2026-04-02 00:53:00,577] [INFO] [core.pipeline] System UNLOCKED
+[2026-04-02 00:53:00,587] [DEBUG] [core.pipeline] Low FPS: 13.3
+[2026-04-02 00:53:04,055] [DEBUG] [core.pipeline] Low FPS: 14.4
+[2026-04-02 00:53:05,590] [INFO] [services.eye_service] Gesture sequence reset
+[2026-04-02 00:53:05,590] [INFO] [core.state_machine] System reset to LOCKED
+[2026-04-02 00:53:06,101] [DEBUG] [core.pipeline] Low FPS: 2.4
+[2026-04-02 00:53:06,693] [DEBUG] [core.pipeline] Low FPS: 2.5
+[2026-04-02 00:53:07,423] [DEBUG] [core.pipeline] Low FPS: 2.0
+[2026-04-02 00:53:08,140] [INFO] [main] Interrupted by user
+[2026-04-02 00:53:26,609] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 00:53:26,660] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 00:53:31,657] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 00:53:33,293] [INFO] [services.face_service] Face verified: Pavan (distance=0.321)
+[2026-04-02 00:53:33,305] [INFO] [core.attendance_pipeline] Recognised: Pavan
+[2026-04-02 00:53:35,116] [INFO] [services.attendance] Attendance file created: data/attendance.csv
+[2026-04-02 00:53:35,142] [INFO] [services.attendance] Attendance marked: Pavan at 00:53:35
+[2026-04-02 00:53:35,143] [INFO] [core.attendance_pipeline] Attendance result for Pavan: CONFIRMED
+[2026-04-02 00:53:39,300] [INFO] [services.face_service] Face verified: Pavan (distance=0.294)
+[2026-04-02 00:53:39,300] [INFO] [core.attendance_pipeline] Recognised: Pavan
+[2026-04-02 00:53:40,781] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 00:53:40,781] [INFO] [services.attendance] Pavan already marked today
+[2026-04-02 00:53:40,781] [INFO] [core.attendance_pipeline] Attendance result for Pavan: DUPLICATE
+[2026-04-02 00:53:45,862] [INFO] [services.face_service] Face verified: Pavan (distance=0.419)
+[2026-04-02 00:53:45,862] [INFO] [core.attendance_pipeline] Recognised: Pavan
+[2026-04-02 00:53:46,193] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 00:53:46,193] [INFO] [services.attendance] Pavan already marked today
+[2026-04-02 00:53:46,193] [INFO] [core.attendance_pipeline] Attendance result for Pavan: DUPLICATE
+[2026-04-02 01:05:37,916] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 01:05:37,940] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 01:05:51,718] [INFO] [core.system_check] System check started
+[2026-04-02 01:05:53,741] [INFO] [core.system_check] Check passed: camera
+[2026-04-02 01:05:56,153] [INFO] [core.system_check] Check passed: thumbs_up
+[2026-04-02 01:05:57,281] [INFO] [core.system_check] Check passed: blink
+[2026-04-02 01:05:59,630] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 01:05:59,649] [INFO] [models.eye_model] HandModel released
+[2026-04-02 01:05:59,649] [INFO] [core.system_check] System check completed successfully
+[2026-04-02 01:06:20,542] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 01:06:25,435] [INFO] [services.add_face] Starting face add for Pavan
+[2026-04-02 01:06:35,330] [DEBUG] [services.add_face] Captured pose: UP
+[2026-04-02 01:07:55,699] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 01:08:00,675] [INFO] [services.add_face] Starting face add for Pavan
+[2026-04-02 01:08:03,042] [DEBUG] [services.add_face] Captured pose: UP
+[2026-04-02 01:09:06,970] [DEBUG] [services.add_face] Captured pose: CENTER
+[2026-04-02 01:12:41,527] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 01:12:43,997] [INFO] [services.add_face] Starting face add for Pavan
+[2026-04-02 01:12:47,175] [DEBUG] [services.add_face] Captured pose: UP
+[2026-04-02 01:13:30,016] [DEBUG] [services.add_face] Captured pose: CENTER
+[2026-04-02 01:15:57,223] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 01:15:57,237] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 01:15:59,710] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 01:16:01,696] [INFO] [services.face_service] Face verified: Pavan (distance=0.449)
+[2026-04-02 01:16:01,849] [INFO] [core.attendance_pipeline] Recognised: Pavan
+[2026-04-02 01:16:04,465] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 01:16:04,465] [INFO] [services.attendance] Pavan already marked today
+[2026-04-02 01:16:04,465] [INFO] [core.attendance_pipeline] Attendance result for Pavan: DUPLICATE
+[2026-04-02 01:16:06,805] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 01:16:06,807] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 01:16:33,923] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 01:16:33,941] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 01:16:36,392] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 01:16:37,280] [INFO] [services.face_service] Face verified: Pavan (distance=0.225)
+[2026-04-02 01:16:37,432] [INFO] [core.attendance_pipeline] Recognised: Pavan
+[2026-04-02 01:16:38,555] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 01:16:38,562] [INFO] [services.attendance] Attendance marked: Pavan at 01:16:38
+[2026-04-02 01:16:38,562] [INFO] [core.attendance_pipeline] Attendance result for Pavan: CONFIRMED
+[2026-04-02 01:16:40,858] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 01:16:40,860] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 10:07:25,758] [INFO] [services.add_face] Starting 10s capture for Pavan
+[2026-04-02 10:07:36,121] [INFO] [services.add_face] Capture done: 14 frames for Pavan
+[2026-04-02 10:07:38,001] [INFO] [services.add_face] Saved encoding for Pavan
+[2026-04-02 10:08:14,713] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 10:08:14,813] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 10:08:14,830] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 10:08:18,042] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 10:08:19,140] [INFO] [services.face_service] Face verified: Pavan (distance=0.205)
+[2026-04-02 10:08:19,358] [INFO] [core.attendance_pipeline] Recognised: Pavan status=PRESENT
+[2026-04-02 10:10:48,014] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 10:10:48,025] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 10:10:48,046] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 10:10:51,800] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 10:10:52,894] [INFO] [services.face_service] Face verified: Pavan (distance=0.255)
+[2026-04-02 10:10:53,131] [INFO] [core.attendance_pipeline] Recognised: Pavan status=PRESENT
+[2026-04-02 10:11:16,431] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 10:11:16,486] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 10:11:16,517] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 10:11:20,324] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 10:11:21,630] [INFO] [services.face_service] Face verified: Pavan (distance=0.399)
+[2026-04-02 10:11:21,823] [INFO] [core.attendance_pipeline] Recognised: Pavan status=PRESENT
+[2026-04-02 10:13:33,839] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 10:13:33,863] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 10:13:33,881] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 10:13:38,620] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 10:13:39,759] [INFO] [services.face_service] Face verified: Pavan (distance=0.432)
+[2026-04-02 10:13:40,000] [INFO] [core.attendance_pipeline] Recognised: Pavan status=None
+[2026-04-02 10:13:41,147] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 10:13:41,152] [INFO] [services.attendance] Marked IN: Pavan at 10:13:41
+[2026-04-02 10:13:43,264] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 10:13:43,272] [INFO] [models.eye_model] HandModel released
+[2026-04-02 10:13:43,275] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 10:13:51,192] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 10:13:51,244] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 10:13:51,268] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 10:13:55,301] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 10:13:56,361] [INFO] [services.face_service] Face verified: Pavan (distance=0.398)
+[2026-04-02 10:13:56,732] [INFO] [core.attendance_pipeline] Recognised: Pavan status=IN
+[2026-04-02 10:14:05,974] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 10:14:05,974] [INFO] [services.attendance] Marked LEFT: Pavan at 10:14:05
+[2026-04-02 10:14:07,998] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 10:14:08,017] [INFO] [models.eye_model] HandModel released
+[2026-04-02 10:14:08,021] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 10:14:22,005] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 10:14:22,027] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 10:14:22,043] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 10:14:25,955] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 10:14:27,021] [INFO] [services.face_service] Face verified: Pavan (distance=0.415)
+[2026-04-02 10:14:27,237] [INFO] [core.attendance_pipeline] Recognised: Pavan status=LEFT
+[2026-04-02 10:14:29,605] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 10:14:29,611] [INFO] [models.eye_model] HandModel released
+[2026-04-02 10:14:29,614] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 10:31:55,102] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 10:31:55,196] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 10:31:55,221] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 10:31:59,318] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 10:32:00,861] [INFO] [services.face_service] Face verified: Pavan (distance=0.258)
+[2026-04-02 10:32:01,105] [INFO] [core.attendance_pipeline] Recognised: Pavan status=LEFT
+[2026-04-02 10:32:03,492] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 10:32:03,499] [INFO] [models.eye_model] HandModel released
+[2026-04-02 10:32:03,499] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 16:35:56,898] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 16:35:56,972] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 16:35:56,992] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 16:35:59,960] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 16:36:02,410] [DEBUG] [services.face_service] Face not recognized
+[2026-04-02 16:36:03,117] [DEBUG] [services.face_service] Face not recognized
+[2026-04-02 16:36:04,491] [DEBUG] [services.face_service] Face not recognized
+[2026-04-02 16:36:34,695] [DEBUG] [services.face_service] Face not recognized
+[2026-04-02 16:36:35,271] [DEBUG] [services.face_service] Face not recognized
+[2026-04-02 16:36:36,655] [DEBUG] [services.face_service] Face not recognized
+[2026-04-02 21:48:41,923] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 21:48:42,024] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 21:48:42,048] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 21:48:46,683] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 21:48:48,121] [INFO] [services.face_service] Face verified: Pavan (distance=0.290)
+[2026-04-02 21:48:48,393] [INFO] [core.attendance_pipeline] Recognised: Pavan status=LEFT
+[2026-04-02 21:48:50,877] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 21:48:50,890] [INFO] [models.eye_model] HandModel released
+[2026-04-02 21:48:50,890] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 21:50:24,379] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 21:50:24,391] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 21:50:34,527] [INFO] [core.system_check] System check started
+[2026-04-02 21:50:36,529] [INFO] [core.system_check] Check passed: camera
+[2026-04-02 21:50:42,055] [INFO] [core.system_check] Check passed: thumbs_up
+[2026-04-02 21:50:43,163] [INFO] [core.system_check] Check passed: blink
+[2026-04-02 21:50:45,499] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 21:50:45,519] [INFO] [models.eye_model] HandModel released
+[2026-04-02 21:50:45,519] [INFO] [core.system_check] System check completed successfully
+[2026-04-02 21:51:50,110] [INFO] [services.add_face] Starting 10s capture for Paan
+[2026-04-02 21:52:00,589] [INFO] [services.add_face] Capture done: 10 frames for Paan
+[2026-04-02 21:52:02,494] [INFO] [services.add_face] Saved encoding for Paan
+[2026-04-02 21:52:12,364] [INFO] [services.face_service] Loaded 2 known encoding(s) from data/encodings.pkl
+[2026-04-02 21:52:12,451] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 21:52:12,479] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 21:52:16,205] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 21:52:17,585] [INFO] [services.face_service] Face verified: Paan (distance=0.236)
+[2026-04-02 21:52:17,799] [INFO] [core.attendance_pipeline] Recognised: Paan status=None
+[2026-04-02 21:52:20,987] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 21:52:20,992] [INFO] [services.attendance] Marked IN: Paan at 21:52:20
+[2026-04-02 21:52:23,374] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 21:52:23,388] [INFO] [models.eye_model] HandModel released
+[2026-04-02 21:52:23,405] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 21:52:38,213] [INFO] [services.face_service] Loaded 2 known encoding(s) from data/encodings.pkl
+[2026-04-02 21:52:38,230] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 21:52:38,248] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 21:52:41,423] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 21:52:42,576] [INFO] [services.face_service] Face verified: Paan (distance=0.190)
+[2026-04-02 21:52:42,791] [INFO] [core.attendance_pipeline] Recognised: Paan status=IN
+[2026-04-02 21:52:47,102] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 21:52:47,105] [INFO] [services.attendance] Marked LEFT: Paan at 21:52:47
+[2026-04-02 21:52:49,442] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 21:52:49,453] [INFO] [models.eye_model] HandModel released
+[2026-04-02 21:52:49,474] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 22:02:49,931] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 22:02:49,948] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 22:02:57,640] [INFO] [core.system_check] System check started
+[2026-04-02 22:02:59,648] [INFO] [core.system_check] Check passed: camera
+[2026-04-02 22:03:01,663] [INFO] [core.system_check] Check passed: thumbs_up
+[2026-04-02 22:03:03,002] [INFO] [core.system_check] Check passed: blink
+[2026-04-02 22:03:05,313] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 22:03:05,332] [INFO] [models.eye_model] HandModel released
+[2026-04-02 22:03:05,332] [INFO] [core.system_check] System check completed successfully
+[2026-04-02 23:36:00,358] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED
+[2026-04-02 23:36:00,992] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 23:36:05,375] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:36:05,411] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:36:16,656] [INFO] [core.system_check] System check started
+[2026-04-02 23:36:18,685] [INFO] [core.system_check] Check passed: camera
+[2026-04-02 23:36:21,370] [INFO] [core.system_check] Check passed: thumbs_up
+[2026-04-02 23:36:21,825] [INFO] [core.system_check] Check passed: blink
+[2026-04-02 23:36:24,169] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:36:24,182] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:36:24,182] [INFO] [core.system_check] System check completed successfully
+[2026-04-02 23:36:51,643] [INFO] [services.add_face] Starting 10s capture for Pavan Patel
+[2026-04-02 23:37:02,015] [INFO] [services.add_face] Capture done: 18 frames for Pavan Patel
+[2026-04-02 23:37:03,863] [INFO] [services.add_face] Saved encoding for Pavan Patel
+[2026-04-02 23:37:03,868] [INFO] [services.employee] Registered employee: Pavan Patel (21212)
+[2026-04-02 23:37:33,174] [INFO] [services.face_service] Loaded 3 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:37:33,230] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:37:33,255] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:37:36,135] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:37:37,334] [INFO] [services.face_service] Face verified: Pavan Patel (distance=0.190)
+[2026-04-02 23:37:37,511] [INFO] [core.attendance_pipeline] Recognised: Pavan Patel status=None
+[2026-04-02 23:37:41,950] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 23:37:41,950] [INFO] [services.attendance] Marked IN: Pavan Patel at 23:37:41
+[2026-04-02 23:37:44,262] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:37:44,269] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:37:44,281] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:38:22,738] [INFO] [services.face_service] Loaded 3 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:38:22,799] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:38:22,828] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:38:26,401] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:38:27,712] [INFO] [services.face_service] Face verified: Pavan Patel (distance=0.199)
+[2026-04-02 23:38:27,942] [INFO] [core.attendance_pipeline] Recognised: Pavan Patel status=IN
+[2026-04-02 23:38:37,152] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 23:38:37,156] [INFO] [services.attendance] Marked LEFT: Pavan Patel at 23:38:37
+[2026-04-02 23:38:39,504] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:38:39,522] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:38:39,524] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:38:41,482] [INFO] [services.face_service] Loaded 3 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:38:41,532] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:38:41,557] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:38:44,517] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:38:45,577] [INFO] [services.face_service] Face verified: Pavan Patel (distance=0.219)
+[2026-04-02 23:38:45,781] [INFO] [core.attendance_pipeline] Recognised: Pavan Patel status=IN
+[2026-04-02 23:38:54,278] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 23:38:54,278] [INFO] [services.attendance] Marked LEFT: Pavan Patel at 23:38:54
+[2026-04-02 23:38:56,633] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:38:56,645] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:38:56,647] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:39:11,487] [INFO] [services.face_service] Loaded 3 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:39:11,538] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:39:11,571] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:39:14,683] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:39:15,754] [INFO] [services.face_service] Face verified: Pavan Patel (distance=0.188)
+[2026-04-02 23:39:15,925] [INFO] [core.attendance_pipeline] Recognised: Pavan Patel status=IN
+[2026-04-02 23:39:27,572] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:39:27,582] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:39:27,583] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:39:29,139] [INFO] [services.face_service] Loaded 3 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:39:29,184] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:39:29,218] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:39:32,039] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:39:32,986] [INFO] [services.face_service] Face verified: Pavan Patel (distance=0.246)
+[2026-04-02 23:39:33,177] [INFO] [core.attendance_pipeline] Recognised: Pavan Patel status=IN
+[2026-04-02 23:39:35,304] [DEBUG] [services.attendance] Attendance file already exists: data/attendance.csv
+[2026-04-02 23:39:35,304] [INFO] [services.attendance] Marked LEFT: Pavan Patel at 23:39:35
+[2026-04-02 23:39:37,438] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:39:37,454] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:39:37,456] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:49:37,737] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED
+[2026-04-02 23:49:38,390] [INFO] [services.attendance] Attendance file initialised
+[2026-04-02 23:49:45,704] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:49:45,743] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:50:11,262] [INFO] [core.system_check] System check started
+[2026-04-02 23:50:13,263] [INFO] [core.system_check] Check passed: camera
+[2026-04-02 23:50:16,941] [INFO] [core.system_check] Check passed: thumbs_up
+[2026-04-02 23:50:17,738] [INFO] [core.system_check] Check passed: blink
+[2026-04-02 23:50:20,030] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:50:20,050] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:50:20,050] [INFO] [core.system_check] System check completed successfully
+[2026-04-02 23:50:54,213] [INFO] [services.add_face] Starting 10s capture for Rohan
+[2026-04-02 23:51:04,437] [INFO] [services.add_face] Capture done: 14 frames for Rohan
+[2026-04-02 23:51:06,284] [INFO] [services.add_face] Saved encoding for Rohan
+[2026-04-02 23:51:06,288] [INFO] [services.employee] Registered employee: Rohan (12345)
+[2026-04-02 23:51:14,285] [INFO] [services.face_service] Loaded 4 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:51:14,333] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:51:14,352] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:51:17,587] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:51:19,429] [INFO] [services.face_service] Face verified: Paan (distance=0.392)
+[2026-04-02 23:51:19,610] [INFO] [core.attendance_pipeline] Recognised: Paan status=None
+[2026-04-02 23:51:23,201] [INFO] [services.attendance] Marked IN: Paan at 23:51:23
+[2026-04-02 23:51:25,292] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:51:25,299] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:51:25,299] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:51:29,336] [INFO] [services.face_service] Loaded 4 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:51:29,387] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:51:29,415] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:51:32,340] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:51:33,388] [INFO] [services.face_service] Face verified: Paan (distance=0.318)
+[2026-04-02 23:51:33,567] [INFO] [core.attendance_pipeline] Recognised: Paan status=IN
+[2026-04-02 23:51:37,878] [INFO] [services.attendance] Marked LEFT: Paan at 23:51:37
+[2026-04-02 23:51:40,217] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:51:40,231] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:51:40,232] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:55:04,684] [INFO] [services.add_face] Starting 10s capture for Pavan
+[2026-04-02 23:55:14,721] [INFO] [services.add_face] Capture done: 16 frames for Pavan
+[2026-04-02 23:55:16,558] [INFO] [services.add_face] Saved encoding for Pavan
+[2026-04-02 23:55:16,568] [INFO] [services.employee] Registered employee: Pavan (12345)
+[2026-04-02 23:55:24,868] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:55:24,915] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:55:24,933] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:55:27,634] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:55:28,683] [INFO] [services.face_service] Face verified: Pavan (distance=0.135)
+[2026-04-02 23:55:28,856] [INFO] [core.attendance_pipeline] Recognised: Pavan status=None
+[2026-04-02 23:55:30,536] [INFO] [services.attendance] Attendance file initialised
+[2026-04-02 23:55:30,539] [INFO] [services.attendance] Marked IN: Pavan at 23:55:30
+[2026-04-02 23:55:32,667] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:55:32,676] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:55:32,678] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:55:35,379] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:55:35,432] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:55:35,456] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:55:38,643] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:55:39,614] [INFO] [services.face_service] Face verified: Pavan (distance=0.100)
+[2026-04-02 23:55:39,893] [INFO] [core.attendance_pipeline] Recognised: Pavan status=IN
+[2026-04-02 23:55:45,006] [INFO] [services.attendance] Marked LEFT: Pavan at 23:55:45
+[2026-04-02 23:55:47,092] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:55:47,112] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:55:47,116] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:55:49,249] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:55:49,294] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:55:49,326] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:55:52,544] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:55:53,645] [INFO] [services.face_service] Face verified: Pavan (distance=0.120)
+[2026-04-02 23:55:53,812] [INFO] [core.attendance_pipeline] Recognised: Pavan status=LEFT
+[2026-04-02 23:55:56,160] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:55:56,168] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:55:56,168] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-02 23:55:57,483] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-02 23:55:57,527] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-02 23:55:57,570] [INFO] [models.eye_model] HandModel initialized
+[2026-04-02 23:56:00,380] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-02 23:56:01,491] [INFO] [services.face_service] Face verified: Pavan (distance=0.123)
+[2026-04-02 23:56:01,767] [INFO] [core.attendance_pipeline] Recognised: Pavan status=LEFT
+[2026-04-02 23:56:04,153] [INFO] [models.eye_model] FaceMesh released
+[2026-04-02 23:56:04,162] [INFO] [models.eye_model] HandModel released
+[2026-04-02 23:56:04,163] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-03 00:00:07,831] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-03 00:00:07,864] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-03 00:00:07,890] [INFO] [models.eye_model] HandModel initialized
+[2026-04-03 00:00:11,348] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-03 00:00:12,437] [INFO] [services.face_service] Face verified: Pavan (distance=0.169)
+[2026-04-03 00:00:12,667] [INFO] [core.attendance_pipeline] Recognised: Pavan status=None
+[2026-04-03 00:00:19,565] [INFO] [services.attendance] Marked IN: Pavan at 00:00:19
+[2026-04-03 00:00:21,932] [INFO] [models.eye_model] FaceMesh released
+[2026-04-03 00:00:21,944] [INFO] [models.eye_model] HandModel released
+[2026-04-03 00:00:21,945] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-03 00:00:23,440] [INFO] [services.face_service] Loaded 1 known encoding(s) from data/encodings.pkl
+[2026-04-03 00:00:23,490] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-03 00:00:23,520] [INFO] [models.eye_model] HandModel initialized
+[2026-04-03 00:00:26,442] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-03 00:00:29,697] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:30,592] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:31,307] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:32,278] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:33,195] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:33,980] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:34,665] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:35,401] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:36,239] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:37,168] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:37,997] [DEBUG] [services.face_service] Face not recognized
+[2026-04-03 00:00:39,623] [INFO] [services.face_service] Face verified: Pavan (distance=0.151)
+[2026-04-03 00:00:39,842] [INFO] [core.attendance_pipeline] Recognised: Pavan status=IN
+[2026-04-03 00:00:43,188] [INFO] [services.attendance] Marked LEFT: Pavan at 00:00:43
+[2026-04-03 00:00:45,466] [INFO] [models.eye_model] FaceMesh released
+[2026-04-03 00:00:45,479] [INFO] [models.eye_model] HandModel released
+[2026-04-03 00:00:45,480] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-03 11:52:48,384] [INFO] [core.state_machine] State: LOCKED -> FACE_VERIFIED
+[2026-04-03 11:52:56,850] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-03 11:52:56,868] [INFO] [models.eye_model] HandModel initialized
+[2026-04-03 11:53:04,817] [INFO] [core.system_check] System check started
+[2026-04-03 11:53:06,835] [INFO] [core.system_check] Check passed: camera
+[2026-04-03 11:53:11,616] [INFO] [core.system_check] Check passed: thumbs_up
+[2026-04-03 11:53:13,014] [INFO] [core.system_check] Check passed: blink
+[2026-04-03 11:53:15,402] [INFO] [models.eye_model] FaceMesh released
+[2026-04-03 11:53:15,415] [INFO] [models.eye_model] HandModel released
+[2026-04-03 11:53:15,415] [INFO] [core.system_check] System check completed successfully
+[2026-04-03 11:54:07,500] [INFO] [services.add_face] Starting 10s capture for yash
+[2026-04-03 11:54:17,584] [INFO] [services.add_face] Capture done: 17 frames for yash
+[2026-04-03 11:54:19,372] [INFO] [services.add_face] Saved encoding for yash
+[2026-04-03 11:54:19,381] [INFO] [services.employee] Registered employee: yash (67890)
+[2026-04-03 11:54:25,145] [INFO] [services.face_service] Loaded 2 known encoding(s) from data/encodings.pkl
+[2026-04-03 11:54:25,147] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-03 11:54:25,172] [INFO] [models.eye_model] HandModel initialized
+[2026-04-03 11:54:27,693] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-03 11:54:30,096] [INFO] [services.face_service] Face verified: yash (distance=0.233)
+[2026-04-03 11:54:30,256] [INFO] [core.attendance_pipeline] Recognised: yash
+[2026-04-03 11:54:31,377] [INFO] [services.attendance] Marked IN: yash (67890) at 11:54:31
+[2026-04-03 11:54:33,678] [INFO] [models.eye_model] FaceMesh released
+[2026-04-03 11:54:33,688] [INFO] [models.eye_model] HandModel released
+[2026-04-03 11:54:33,700] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-03 11:54:37,053] [INFO] [services.face_service] Loaded 2 known encoding(s) from data/encodings.pkl
+[2026-04-03 11:54:37,085] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-03 11:54:37,107] [INFO] [models.eye_model] HandModel initialized
+[2026-04-03 11:54:39,560] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-03 11:54:42,413] [INFO] [services.face_service] Face verified: yash (distance=0.203)
+[2026-04-03 11:54:42,576] [INFO] [core.attendance_pipeline] Recognised: yash
+[2026-04-03 11:54:54,483] [INFO] [models.eye_model] FaceMesh released
+[2026-04-03 11:54:54,493] [INFO] [models.eye_model] HandModel released
+[2026-04-03 11:54:54,493] [INFO] [core.attendance_pipeline] Attendance pipeline stopped
+[2026-04-03 11:55:28,706] [INFO] [services.face_service] Loaded 2 known encoding(s) from data/encodings.pkl
+[2026-04-03 11:55:28,732] [INFO] [models.eye_model] FaceMesh model initialized
+[2026-04-03 11:55:28,743] [INFO] [models.eye_model] HandModel initialized
+[2026-04-03 11:55:31,433] [INFO] [core.attendance_pipeline] Attendance pipeline started
+[2026-04-03 11:55:33,720] [INFO] [services.face_service] Face verified: Pavan (distance=0.365)
+[2026-04-03 11:55:33,889] [INFO] [core.attendance_pipeline] Recognised: Pavan
+[2026-04-03 11:55:36,218] [INFO] [models.eye_model] FaceMesh released
+[2026-04-03 11:55:36,226] [INFO] [models.eye_model] HandModel released
+[2026-04-03 11:55:36,228] [INFO] [core.attendance_pipeline] Attendance pipeline stopped

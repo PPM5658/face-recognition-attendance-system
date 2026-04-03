@@ -1,0 +1,19 @@
+services:
+  face-attendance:
+    build: .
+    image: face-attendance-system
+    container_name: face_attendance
+    environment:
+      - DISPLAY=${DISPLAY}
+    volumes:
+      # Persist face encodings and attendance data
+      - ./data:/app/data
+      # Persist logs
+      - ./logs:/app/logs
+      # Share host display for camera window
+      - /tmp/.X11-unix:/tmp/.X11-unix
+    devices:
+      # Share webcam with container
+      - /dev/video0:/dev/video0
+    network_mode: host
+    restart: unless-stopped
